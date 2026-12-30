@@ -1,0 +1,15 @@
+{
+  "next_index": 6,
+  "rotation_size": 5,
+  "last_run": "2026-12-30",
+  "unresolved": [
+    "Zaine !responsecurve=Classic 与快照曲线线性冲突",
+    "Panic !sens 4-3 与 !sensitivity 5-4 冲突; res/resolution 冲突; monitor M10S vs M10S II; Tarantula Pro vs 8K 表述",
+    "Xynew !hyperstrike 指向 Discord 未核实; !controller GameSir Tarantula vs 快照 Battle Beaver PS4; monitor 冲突",
+    "LOTR31 !settings 剪辑内容与时间码待核; ALC 开 vs !alcs all default",
+    "Walking_L 无出处, 账号未找到",
+    "Effect controller/FOV/monitor 与快照冲突, 指令无日期待复核"
+  ],
+  "snapshot_date": "2026-12-30",
+  "watch": []
+}

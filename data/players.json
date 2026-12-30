@@ -1,0 +1,2884 @@
+{
+  "snapshot_date": "2026-12-30",
+  "players": [
+    {
+      "index": 1,
+      "id": "jesko",
+      "name": "Jesko",
+      "region": "亚太南",
+      "fields": {},
+      "summary_recorded": false,
+      "sources": [
+        "https://nightbot.tv/t/jeskoesk/commands"
+      ]
+    },
+    {
+      "index": 2,
+      "id": "walking-l",
+      "name": "Walking_L",
+      "region": "亚太南",
+      "fields": {},
+      "summary_recorded": false,
+      "sources": []
+    },
+    {
+      "index": 3,
+      "id": "effect",
+      "name": "Effect",
+      "region": "欧洲、中东及非洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-11-28",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-11-28",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-11-28",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-11-28",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1920x1440",
+          "date": "2026-12-13",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "110",
+          "date": "2026-12-13",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "ZOWIE XL2546K",
+          "date": "2026-11-28",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "GameSir Tarantula 8K",
+          "date": "2026-11-28",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/effect/commands",
+        "https://streamelements.com/effect/commands",
+        "https://b-gamers.net/apex-effect/"
+      ]
+    },
+    {
+      "index": 4,
+      "id": "zaine",
+      "name": "Zaine",
+      "region": "欧洲、中东及非洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-12-04",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-12-04",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-12-04",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-12-04",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1920x1440",
+          "date": "2026-12-27",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "120",
+          "date": "2026-12-04",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "Sony INZONE M10S II",
+          "date": "2026-12-08",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "HeliumStrike II",
+          "date": "2026-12-27",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/zaine/commands",
+        "https://streamelements.com/zaine/commands",
+        "https://b-gamers.net/apex-zaine/"
+      ]
+    },
+    {
+      "index": 5,
+      "id": "unlucky",
+      "name": "unlucky",
+      "region": "欧洲、中东及非洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "2560x1440",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "120",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "ZOWIE XL2566K",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Void Gaming FireBird Shock",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://streamelements.com/vunlucky/commands",
+        "https://b-gamers.net/apex-unlucky/"
+      ]
+    },
+    {
+      "index": 6,
+      "id": "zhidan",
+      "name": "zhidan",
+      "region": "欧洲、中东及非洲",
+      "fields": {},
+      "summary_recorded": false,
+      "sources": [
+        "https://streamelements.com/izhidan/commands"
+      ]
+    },
+    {
+      "index": 7,
+      "id": "kind4",
+      "name": "KIND4",
+      "region": "欧洲、中东及非洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-08-12",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-08-12",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-08-12",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-08-12",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "Sony INZONE M10S",
+          "date": "2026-05-06",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "GameSir G7 Pro 8K",
+          "date": "2026-10-04",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/kind4_/commands",
+        "https://streamelements.com/kind4_/commands"
+      ]
+    },
+    {
+      "index": 8,
+      "id": "blasts",
+      "name": "Blasts",
+      "region": "欧洲、中东及非洲",
+      "fields": {
+        "resolution": {
+          "value": "1920x1440",
+          "date": "2026-06-04",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "118",
+          "date": "2026-06-04",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/blastsgg/commands",
+        "https://streamelements.com/blastsgg/commands"
+      ]
+    },
+    {
+      "index": 9,
+      "id": "akku",
+      "name": "akku",
+      "region": "欧洲、中东及非洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1920x1440",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "120",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "Sony INZONE M10S",
+          "date": "2026-10-30",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Void Gaming GENESIS",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/akkuger/commands",
+        "https://streamelements.com/akkuger/commands",
+        "https://b-gamers.net/apex-akku/",
+        "https://www.twitch.tv/akkuger/clip/FurtiveVenomousLouseTriHard-PInWqwglv_72MLoK"
+      ]
+    },
+    {
+      "index": 10,
+      "id": "tyler",
+      "name": "Tyler",
+      "region": "欧洲、中东及非洲",
+      "fields": {},
+      "summary_recorded": false,
+      "sources": []
+    },
+    {
+      "index": 11,
+      "id": "kaishihaa",
+      "name": "KaishiHaa",
+      "region": "欧洲、中东及非洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-07-04",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-07-04",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-07-04",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-07-04",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1920x1440",
+          "date": "2026-07-04",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "120",
+          "date": "2026-07-04",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "Sony INZONE M10S",
+          "date": "2026-08-18",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Void Gaming FireBird A*",
+          "date": "2026-11-11",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/kaishihaa/commands",
+        "https://streamelements.com/kaishihaa/commands"
+      ]
+    },
+    {
+      "index": 12,
+      "id": "kazakh",
+      "name": "kazakh",
+      "region": "欧洲、中东及非洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-12-12",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-12-12",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-12-12",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-12-12",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "2304x1440",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "120",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "polling_rate": {
+          "value": "1000",
+          "date": "2026-12-01",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/kazakh/commands",
+        "https://b-gamers.net/apex-kazakh/",
+        "https://clips.twitch.tv/IronicHardPigeonSquadGoals-yjK3DAK2e9cniII9",
+        "https://www.twitch.tv/kazakh/clip/SparklyTolerantScorpionCoolStoryBob-eYAs4IMeonUuDgbm"
+      ]
+    },
+    {
+      "index": 13,
+      "id": "lufka",
+      "name": "Lufka",
+      "region": "欧洲、中东及非洲",
+      "fields": {},
+      "summary_recorded": false,
+      "sources": [
+        "https://streamelements.com/panlufka/commands"
+      ]
+    },
+    {
+      "index": 14,
+      "id": "remixpowers",
+      "name": "RemixPowers",
+      "region": "欧洲、中东及非洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-06-02",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-06-02",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-06-02",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-06-02",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "2304x1440",
+          "date": "2026-06-24",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "120",
+          "date": "2026-06-27",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "HyperStrike",
+          "date": "2026-11-27",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://streamelements.com/remixpowers/commands",
+        "https://www.twitch.tv/remixpowers/clip/TubularRacyMageImGlitch-DgWbVeNtBfjkKz_I"
+      ]
+    },
+    {
+      "index": 15,
+      "id": "ihenchman",
+      "name": "iHenchman",
+      "region": "欧洲、中东及非洲",
+      "fields": {
+        "controller": {
+          "value": "GameSir Tarantula",
+          "date": "2026-08-15",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/ihenchman/commands",
+        "https://streamelements.com/ihenchman/commands"
+      ]
+    },
+    {
+      "index": 16,
+      "id": "guts",
+      "name": "Guts",
+      "region": "欧洲、中东及非洲",
+      "fields": {},
+      "summary_recorded": false,
+      "sources": []
+    },
+    {
+      "index": 17,
+      "id": "kyner",
+      "name": "Kyner",
+      "region": "欧洲、中东及非洲",
+      "fields": {},
+      "summary_recorded": false,
+      "sources": [
+        "https://streamelements.com/kyner__/commands"
+      ]
+    },
+    {
+      "index": 18,
+      "id": "mysi",
+      "name": "Mysi",
+      "region": "欧洲、中东及非洲",
+      "fields": {},
+      "summary_recorded": false,
+      "sources": [
+        "https://nightbot.tv/t/vmysi/commands",
+        "https://streamelements.com/vmysi/commands"
+      ]
+    },
+    {
+      "index": 19,
+      "id": "nono",
+      "name": "Nono",
+      "region": "欧洲、中东及非洲",
+      "fields": {},
+      "summary_recorded": false,
+      "sources": []
+    },
+    {
+      "index": 20,
+      "id": "koyful",
+      "name": "Koyful",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "alc": {
+          "value": "关",
+          "date": "2026-12-01",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1920x1440",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "116",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "Sony INZONE M10S",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "HyperStrike 8K",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/koyful/commands",
+        "https://streamelements.com/koyful/commands",
+        "https://b-gamers.net/apex-koyful/",
+        "https://prosettings.net/players/koyful/"
+      ]
+    },
+    {
+      "index": 21,
+      "id": "genburten",
+      "name": "Genburten",
+      "region": "美洲",
+      "fields": {
+        "alc": {
+          "value": "开",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1920x1080",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "110",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "ZOWIE XL2546K",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Sony DualShock 4",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/genburten/commands",
+        "https://streamelements.com/genburten/commands",
+        "https://b-gamers.net/apex-genburten/",
+        "https://prosettings.net/players/genburten/",
+        "https://www.setup.gg/genburten-apex-legends-settings/"
+      ]
+    },
+    {
+      "index": 22,
+      "id": "panic",
+      "name": "Panic",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "存在冲突",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "alc": {
+          "value": "关",
+          "date": "2026-08-05",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1920x1440",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "120",
+          "date": "2026-11-24",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "Sony INZONE M10S II",
+          "date": "2026-12-14",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "GameSir Tarantula 8K",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/panicapex/commands",
+        "https://streamelements.com/panicapex/commands",
+        "https://b-gamers.net/apex-panic/"
+      ]
+    },
+    {
+      "index": 23,
+      "id": "imperialhal",
+      "name": "ImperialHal",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-11-04",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-11-04",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-11-04",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-11-04",
+          "source": "seed-snapshot"
+        },
+        "alc": {
+          "value": "关",
+          "date": "2026-06-08",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "110",
+          "date": "2026-11-04",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "Sony INZONE M10S",
+          "date": "2026-11-04",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "HyperStrike XBOX",
+          "date": "2026-11-17",
+          "source": "seed-snapshot"
+        },
+        "polling_rate": {
+          "value": "8000",
+          "date": "2026-11-17",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/imperialhal__/commands",
+        "https://streamelements.com/imperialhal__/commands",
+        "https://b-gamers.net/apex-imperialhal/",
+        "https://www.twitch.tv/imperialhal__/clip/TriangularCheerfulHumanRitzMitz-Ovatql14w_tjug1D",
+        "https://prosettings.net/players/imperialhal/"
+      ]
+    },
+    {
+      "index": 24,
+      "id": "gild",
+      "name": "Gild",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-10-30",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-10-30",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-10-30",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-10-30",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "2304x1440",
+          "date": "2026-11-22",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "120",
+          "date": "2026-12-09",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "ZOWIE XQ2766X",
+          "date": "2026-10-30",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "HyperStrike PS4",
+          "date": "2026-12-28",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/gild/commands",
+        "https://b-gamers.net/apex-gild/"
+      ]
+    },
+    {
+      "index": 25,
+      "id": "yjely",
+      "name": "yJely",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-11-01",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-11-01",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-11-01",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-11-01",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "2304x1440",
+          "date": "2026-12-29",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "108",
+          "date": "2026-11-01",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "FireBird 8K",
+          "date": "2026-12-29",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://streamelements.com/yjely/commands",
+        "https://b-gamers.net/apex-yjely/"
+      ]
+    },
+    {
+      "index": 26,
+      "id": "sacred",
+      "name": "sacred",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "alc": {
+          "value": "关",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1920x1440",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "ASUS ROG Swift 系列（具体型号待核）",
+          "date": "2026-12-18",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Void Gaming FireBird A",
+          "date": "2026-12-02",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/sacred/commands",
+        "https://streamelements.com/sacred/commands",
+        "https://b-gamers.net/apex-sacred/",
+        "https://www.twitch.tv/sacred/clip/LitigiousAwkwardEndiveMrDestructoid-ecw_Z9ZCLRMtNkF8",
+        "https://www.twitch.tv/sacred/clip/MoistFurryKimchiKippa-Lcdc2AnkQLo96B5V"
+      ]
+    },
+    {
+      "index": 27,
+      "id": "wxltzy",
+      "name": "Wxltzy",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-12-10",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-12-10",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-12-10",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "小",
+          "date": "2026-12-10",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1680x1050",
+          "date": "2026-12-10",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "108",
+          "date": "2026-12-10",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "Acer Predator",
+          "date": "2026-12-10",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "GameSir Tarantula 8K PC",
+          "date": "2026-12-10",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/wxltzy/commands",
+        "https://streamelements.com/wxltzy/commands",
+        "https://b-gamers.net/apex-wxltzy/"
+      ]
+    },
+    {
+      "index": 28,
+      "id": "xynew",
+      "name": "Xynew",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-12-09",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-12-09",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-12-09",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-12-09",
+          "source": "seed-snapshot"
+        },
+        "alc": {
+          "value": "关",
+          "date": "2026-06-30",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1920x1440",
+          "date": "2026-12-09",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "108",
+          "date": "2026-12-09",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "ZOWIE XQ2566X",
+          "date": "2026-12-09",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Battle Beaver Customs PS4",
+          "date": "2026-12-09",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/xynew/commands",
+        "https://streamelements.com/xynew/commands",
+        "https://b-gamers.net/apex-xynew/",
+        "https://www.twitch.tv/xynew/clip/AlertRepleteShingleStrawBeary-OSZYwrjMoB1EJpQW",
+        "https://www.twitch.tv/xynew/clip/JollyKnottySashimiCorgiDerp-ega6XYdMvCgkYkYX",
+        "https://prosettings.net/players/xynew/"
+      ]
+    },
+    {
+      "index": 29,
+      "id": "carter",
+      "name": "Carter",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-12-02",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-12-02",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-12-02",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-12-02",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "2304x1440",
+          "date": "2026-12-02",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "120",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "Sony INZONE M10S",
+          "date": "2026-12-02",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "GameSir G7 Pro 8K",
+          "date": "2026-12-02",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://streamelements.com/cartergk0/commands",
+        "https://b-gamers.net/apex-carter/"
+      ]
+    },
+    {
+      "index": 30,
+      "id": "yanya",
+      "name": "YanYa",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-12-11",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-12-11",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-12-11",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-12-11",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1920x1440",
+          "date": "2026-12-11",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "115",
+          "date": "2026-12-11",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "Sony INZONE M10S",
+          "date": "2026-12-11",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Void Gaming FireBird A",
+          "date": "2026-12-11",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://b-gamers.net/apex-yanya/"
+      ]
+    },
+    {
+      "index": 31,
+      "id": "phony",
+      "name": "Phony",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "4",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "经典",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "alc": {
+          "value": "关",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1680x1050",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "110",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "ASUS TUF VG259QM",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Sony PS4 Battle Beaver",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/phonyhead/commands",
+        "https://streamelements.com/phonyhead/commands",
+        "https://prosettings.net/players/phony/"
+      ]
+    },
+    {
+      "index": 32,
+      "id": "lotr31",
+      "name": "LOTR31",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-12-21",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-12-21",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-12-21",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-12-21",
+          "source": "seed-snapshot"
+        },
+        "alc": {
+          "value": "开",
+          "date": "2026-12-11",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "2131x1332",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "120",
+          "date": "2026-12-21",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "Sony INZONE M10S",
+          "date": "2026-12-21",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Void Gaming GENESIS",
+          "date": "2026-12-21",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/thelotr31/commands",
+        "https://b-gamers.net/apex-lotr31/",
+        "https://clips.twitch.tv/ExcitedFastKimchiOMGScoots-LqLJ0TJMsx1Wvb0Z",
+        "https://www.twitch.tv/thelotr31/clip/PricklyFaintEyeballUnSane-4LoOBmAbDgHbgpB2"
+      ]
+    },
+    {
+      "index": 33,
+      "id": "neazul",
+      "name": "Neazul",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-03-11",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-03-11",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "经典",
+          "date": "2026-03-11",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-03-11",
+          "source": "seed-snapshot"
+        },
+        "alc": {
+          "value": "关",
+          "date": "2026-03-11",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1920x1080",
+          "date": "2026-03-11",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "110",
+          "date": "2026-03-11",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "Alienware AW2524H",
+          "date": "2026-03-11",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Sony PS5 DualSense",
+          "date": "2026-03-11",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://prosettings.net/players/neazul/"
+      ]
+    },
+    {
+      "index": 34,
+      "id": "sikezz",
+      "name": "Sikezz",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1920x1440",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "120",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "Sony INZONE M10S",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Zero Customs HyperStrike 8K",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://streamelements.com/sikezz/commands",
+        "https://b-gamers.net/apex-sikezz/"
+      ]
+    },
+    {
+      "index": 35,
+      "id": "deeds",
+      "name": "Deeds",
+      "region": "美洲",
+      "fields": {},
+      "summary_recorded": false,
+      "sources": [
+        "https://nightbot.tv/t/deeds/commands",
+        "https://streamelements.com/deeds/commands"
+      ]
+    },
+    {
+      "index": 36,
+      "id": "jfuture",
+      "name": "JFuture",
+      "region": "美洲",
+      "fields": {},
+      "summary_recorded": false,
+      "sources": []
+    },
+    {
+      "index": 37,
+      "id": "zap",
+      "name": "zap",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-10-29",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-10-29",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-10-29",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-10-29",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "2304x1440",
+          "date": "2026-10-29",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "110",
+          "date": "2026-10-29",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "Sony INZONE M10S",
+          "date": "2026-10-29",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "GameSir G7 Pro 8K PC",
+          "date": "2026-10-29",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/zaptoh/commands",
+        "https://streamelements.com/zaptoh/commands",
+        "https://b-gamers.net/apex-zap/"
+      ]
+    },
+    {
+      "index": 38,
+      "id": "shooby",
+      "name": "Shooby",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-10-09",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-10-09",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-10-09",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-10-09",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1920x1200",
+          "date": "2026-09-27",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "GameSir Tarantula",
+          "date": "2026-10-09",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/shoobytooby/commands",
+        "https://streamelements.com/shoobytooby/commands"
+      ]
+    },
+    {
+      "index": 39,
+      "id": "dark",
+      "name": "Dark",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "1",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1920x1440",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "120",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "Sony INZONE M10S",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Void Gaming GENESIS",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": []
+    },
+    {
+      "index": 40,
+      "id": "dooplex",
+      "name": "dooplex",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-10-31",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "1",
+          "date": "2026-10-31",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-10-31",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "小",
+          "date": "2026-10-31",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1920x1080",
+          "date": "2026-12-01",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "104",
+          "date": "2026-12-01",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "MSI Optix G271",
+          "date": "2026-12-01",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Sony DualShock 4",
+          "date": "2026-12-01",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/dooplex/commands",
+        "https://streamelements.com/dooplex/commands",
+        "https://b-gamers.net/apex-dooplex/",
+        "https://prosettings.net/players/dooplex/"
+      ]
+    },
+    {
+      "index": 41,
+      "id": "jaguares",
+      "name": "jaguares",
+      "region": "美洲",
+      "fields": {
+        "resolution": {
+          "value": "2304x1440",
+          "date": "2026-12-15",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "120",
+          "date": "2026-12-15",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "GameSir G7 Pro 8K",
+          "date": "2026-04-23",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/jaguares1/commands",
+        "https://streamelements.com/jaguares1/commands"
+      ]
+    },
+    {
+      "index": 42,
+      "id": "slayr",
+      "name": "Slayr",
+      "region": "美洲",
+      "fields": {
+        "resolution": {
+          "value": "2304x1440",
+          "date": "2026-08-24",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "110",
+          "date": "2026-08-24",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "GameSir G7 Pro 8K",
+          "date": "2026-09-01",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://streamelements.com/slayrszn/commands"
+      ]
+    },
+    {
+      "index": 43,
+      "id": "buxtz",
+      "name": "Buxtz",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-07-29",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "2",
+          "date": "2026-07-29",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-07-29",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-07-29",
+          "source": "seed-snapshot"
+        },
+        "alc": {
+          "value": "关",
+          "date": "2026-07-29",
+          "source": "seed-snapshot"
+        },
+        "alc_per_optic": {
+          "value": "开",
+          "date": "2026-07-29",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "2304x1440",
+          "date": "2026-08-20",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "120",
+          "date": "2026-11-26",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "MSI MAG 272Q X24",
+          "date": "2026-11-26",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "GameSir Tarantula 8K",
+          "date": "2026-11-26",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/buxtz/commands",
+        "https://streamelements.com/buxtz/commands",
+        "https://www.twitch.tv/buxtz/clip/SarcasticFantasticPlumberCmonBruh-0D2YxhfCumCMJvsf"
+      ]
+    },
+    {
+      "index": 44,
+      "id": "gyozey",
+      "name": "Gyozey",
+      "region": "美洲",
+      "fields": {
+        "controller": {
+          "value": "GameSir Tarantula 8K",
+          "date": "2026-12-04",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/gyozey/commands",
+        "https://streamelements.com/gyozey/commands"
+      ]
+    },
+    {
+      "index": 45,
+      "id": "chaosfeelings",
+      "name": "ChaosFeelings",
+      "region": "美洲",
+      "fields": {},
+      "summary_recorded": false,
+      "sources": []
+    },
+    {
+      "index": 46,
+      "id": "chikis",
+      "name": "Chikis",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-05-04",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-05-04",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-05-04",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-05-04",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "GameSir G7 Pro",
+          "date": "2026-09-20",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/chik1s_/commands",
+        "https://streamelements.com/chik1s_/commands"
+      ]
+    },
+    {
+      "index": 47,
+      "id": "cole",
+      "name": "Cole",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-07-25",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-07-25",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-07-25",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-07-25",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "2304x1440",
+          "date": "2026-08-13",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "120",
+          "date": "2026-10-12",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Void Gaming FireBird A Sense",
+          "date": "2026-12-29",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/nip_cole/commands",
+        "https://streamelements.com/nip_cole/commands",
+        "https://www.twitch.tv/NIP_Cole/clip/BloodyAcceptableChamoisVoteYea-yWKtRdb4beSXUTZ6"
+      ]
+    },
+    {
+      "index": 48,
+      "id": "dig",
+      "name": "Dig",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1920x1440",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "120",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "ASUS ROG Strix OLED XG27AQDMG",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "EliteTrix Hyperstrike",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": []
+    },
+    {
+      "index": 49,
+      "id": "dj",
+      "name": "Dj",
+      "region": "美洲",
+      "fields": {},
+      "summary_recorded": false,
+      "sources": []
+    },
+    {
+      "index": 50,
+      "id": "floating",
+      "name": "Floating",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-10-29",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "1",
+          "date": "2026-10-29",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-10-29",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-10-29",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Flydigi Vader 5 Pro",
+          "date": "2026-10-29",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/floatingapex0/commands",
+        "https://streamelements.com/floatingapex0/commands",
+        "https://b-gamers.net/apex-floating/"
+      ]
+    },
+    {
+      "index": 51,
+      "id": "fuhhnq",
+      "name": "Fuhhnq",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-11-15",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-11-15",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-11-15",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-11-15",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1776x1332",
+          "date": "2026-11-15",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "Sony INZONE M10S",
+          "date": "2026-07-01",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "HyperStrike",
+          "date": "2026-12-26",
+          "source": "seed-snapshot"
+        },
+        "polling_rate": {
+          "value": "8000",
+          "date": "2026-12-26",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://streamelements.com/fuhhnq/commands",
+        "https://www.twitch.tv/fuhhnq/clip/VibrantCoweringDuckOSfrog-oW-MH19K3ANiVezh",
+        "https://www.twitch.tv/fuhhnq/clip/JazzyTransparentGerbilTheTarFu-K8406374yHffhCv4"
+      ]
+    },
+    {
+      "index": 52,
+      "id": "kaydnw",
+      "name": "kaydnw",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "1",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "2560x1440",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "106",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "Sony INZONE M10S II",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": []
+    },
+    {
+      "index": 53,
+      "id": "staynaughty",
+      "name": "StayNaughty",
+      "region": "美洲",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-06-10",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-06-10",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-06-10",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-06-10",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Battle Beaver Customs PS4",
+          "date": "2026-06-10",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://b-gamers.net/apex-staynaughty/"
+      ]
+    },
+    {
+      "index": 54,
+      "id": "yulariman",
+      "name": "Yulariman",
+      "region": "亚太北",
+      "fields": {
+        "hipfire": {
+          "value": "3",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "1",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1920x1200",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "110",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Void Gaming FireBird Sense",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://b-gamers.net/apex-yulariman/"
+      ]
+    },
+    {
+      "index": 55,
+      "id": "lykq",
+      "name": "Lykq",
+      "region": "亚太北",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "alc": {
+          "value": "关",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "alc_per_optic": {
+          "value": "开",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "bleedthrough": {
+          "value": "开",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "2304x1440",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "115",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "Sony INZONE M10S",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "LEADJOY HeliumStrike II P4",
+          "date": "2026-12-24",
+          "source": "seed-snapshot"
+        },
+        "polling_rate": {
+          "value": "8000",
+          "date": "2026-12-24",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/lykq8don/commands",
+        "https://www.twitch.tv/lykq8don/clip/AdventurousExuberantPidgeonGOWSkull-RU6xY0d3HsUYOgPB"
+      ]
+    },
+    {
+      "index": 56,
+      "id": "mike",
+      "name": "Mike",
+      "region": "亚太北",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-11-28",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "1",
+          "date": "2026-11-28",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-11-28",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-11-28",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/immikeyyyz/commands",
+        "https://b-gamers.net/apex-mike/"
+      ]
+    },
+    {
+      "index": 57,
+      "id": "axis",
+      "name": "Axis",
+      "region": "亚太北",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-12-11",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "2",
+          "date": "2026-12-11",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-12-11",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-12-11",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "2560x1440",
+          "date": "2026-12-11",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "108",
+          "date": "2026-12-11",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/axiss311/commands",
+        "https://b-gamers.net/apex-axis/"
+      ]
+    },
+    {
+      "index": 58,
+      "id": "p4rufa",
+      "name": "4rufa",
+      "region": "亚太北",
+      "fields": {
+        "hipfire": {
+          "value": "5",
+          "date": "2026-11-30",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "2",
+          "date": "2026-11-30",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-11-30",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-11-30",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1920x1200",
+          "date": "2026-11-30",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "110",
+          "date": "2026-11-30",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "Sony INZONE M10S",
+          "date": "2026-11-30",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Void Gaming FireBird Shock PS4",
+          "date": "2026-11-30",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/4rufq/commands",
+        "https://b-gamers.net/apex-4rufa/"
+      ]
+    },
+    {
+      "index": 59,
+      "id": "satuki",
+      "name": "Satuki",
+      "region": "亚太北",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-10-31",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "1",
+          "date": "2026-10-31",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-10-31",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-10-31",
+          "source": "seed-snapshot"
+        },
+        "alc": {
+          "value": "关",
+          "date": "2026-03-11",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "2368x1776",
+          "date": "2026-10-31",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "110",
+          "date": "2026-10-31",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "ZOWIE XL2566K",
+          "date": "2026-10-31",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "GameSir Tarantula 8K PC",
+          "date": "2026-10-31",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/satuking_/commands",
+        "https://b-gamers.net/apex-satuki/",
+        "https://prosettings.net/players/satuki/"
+      ]
+    },
+    {
+      "index": 60,
+      "id": "kakigoori7",
+      "name": "kakigoori7",
+      "region": "亚太北",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-11-28",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-11-28",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-11-28",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-11-28",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1920x1440",
+          "date": "2026-11-28",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "116",
+          "date": "2026-12-01",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "Sony INZONE M10S",
+          "date": "2026-11-28",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Void Gaming GENESIS",
+          "date": "2026-11-28",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/kakigoori7/commands",
+        "https://b-gamers.net/apex-kakigoori7/"
+      ]
+    },
+    {
+      "index": 61,
+      "id": "xtsuvi",
+      "name": "Xtsuvi",
+      "region": "亚太北",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "2560x1440",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "108",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Void Gaming FireBird Shock PS4",
+          "date": "2026-12-17",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/xtsuvi_/commands",
+        "https://b-gamers.net/apex-xtsuvi/"
+      ]
+    },
+    {
+      "index": 62,
+      "id": "mo-mon",
+      "name": "Mo-mon",
+      "region": "亚太北",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "2",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "小",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1680x1050",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "ZOWIE XL2546K",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "GameSir G7 Pro 8K",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/momon______/commands",
+        "https://b-gamers.net/apex-mo-mon/"
+      ]
+    },
+    {
+      "index": 63,
+      "id": "moyashii-9",
+      "name": "Moyashii_9",
+      "region": "亚太北",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-11-02",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "2",
+          "date": "2026-11-02",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-11-02",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-11-02",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "2368x1332",
+          "date": "2026-11-02",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "108",
+          "date": "2026-11-02",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Void Gaming FireBird Shock PS4",
+          "date": "2026-11-02",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://b-gamers.net/apex-moyashii_9/"
+      ]
+    },
+    {
+      "index": 64,
+      "id": "miak",
+      "name": "MiaK",
+      "region": "亚太北",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1920x1080",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "108",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "ZOWIE XL2546K",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Void Gaming FireBird Sense",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/miaknightley/commands",
+        "https://streamelements.com/miaknightley/commands",
+        "https://b-gamers.net/apex-miak/"
+      ]
+    },
+    {
+      "index": 65,
+      "id": "chappy",
+      "name": "Chappy",
+      "region": "亚太北",
+      "fields": {
+        "hipfire": {
+          "value": "5",
+          "date": "2026-12-03",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "1",
+          "date": "2026-12-03",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-12-03",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-12-03",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1920x1080",
+          "date": "2026-12-03",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "110",
+          "date": "2026-12-03",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Void Gaming GENESIS",
+          "date": "2026-12-03",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://b-gamers.net/apex-chappy/"
+      ]
+    },
+    {
+      "index": 66,
+      "id": "aqbajapan",
+      "name": "AQBAJAPAN",
+      "region": "亚太北",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "1",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1728x1080",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "104",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "Sony INZONE M10S",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "LEADJOY HeliumStrike 2",
+          "date": "2026-12-23",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/aqba_japan_/commands",
+        "https://b-gamers.net/apex-aqbajapan/"
+      ]
+    },
+    {
+      "index": 67,
+      "id": "damadao",
+      "name": "DAMADAO",
+      "region": "亚太北",
+      "fields": {
+        "hipfire": {
+          "value": "3",
+          "date": "2026-11-02",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-11-02",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-11-02",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-11-02",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1440x1080",
+          "date": "2026-11-02",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Sony DualSense Edge",
+          "date": "2026-11-02",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/damadaooo/commands",
+        "https://b-gamers.net/apex-DAMADAO/"
+      ]
+    },
+    {
+      "index": 68,
+      "id": "ein",
+      "name": "Ein",
+      "region": "亚太北",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "小",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Void Gaming FireBird Sense",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://b-gamers.net/apex-ein/"
+      ]
+    },
+    {
+      "index": 69,
+      "id": "gavomk",
+      "name": "gavomk",
+      "region": "亚太北",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1600x1200",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "120",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        },
+        "monitor": {
+          "value": "Sony INZONE M10S",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Void Gaming FireBird Sense",
+          "date": "2026-11-23",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://b-gamers.net/apex-gavomk/"
+      ]
+    },
+    {
+      "index": 70,
+      "id": "juxo",
+      "name": "Juxo",
+      "region": "亚太北",
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "ads": {
+          "value": "2",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1728x1080",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "fov": {
+          "value": "110",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        },
+        "controller": {
+          "value": "Sony DualSense Edge",
+          "date": "2026-11-19",
+          "source": "seed-snapshot"
+        }
+      },
+      "summary_recorded": true,
+      "sources": [
+        "https://nightbot.tv/t/like_this_juzo/commands",
+        "https://b-gamers.net/apex-juxo/"
+      ]
+    }
+  ]
+}

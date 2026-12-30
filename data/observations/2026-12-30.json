@@ -1,0 +1,1756 @@
+{
+  "date": "2026-12-30",
+  "collected_at_utc": "2026-12-30T10:02:01.979008+00:00",
+  "rotation_window": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "players": [
+    {
+      "index": 4,
+      "id": "zaine",
+      "name": "Zaine",
+      "sources": [
+        {
+          "url": "https://nightbot.tv/t/zaine/commands",
+          "type": "nightbot",
+          "data": {
+            "channel_id": "5c1c2479ba350a08ab0b3e3c",
+            "display_name": "Zaine",
+            "provider_id": "133058238",
+            "channel_updated_at": "2026-07-24T17:56:43.684Z",
+            "commands": "needs-rendered-page"
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://streamelements.com/zaine/commands",
+          "type": "streamelements",
+          "data": {
+            "channel_id": "5f37d4edeac374d1507c553d",
+            "display_name": "Zaine",
+            "commands": {}
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://b-gamers.net/apex-zaine/",
+          "type": "bestgamers",
+          "data": {
+            "page_date": "2026-12-04",
+            "text_sha256": "cb95e3791633b696f9189d47aee3a344a8ed0ac986d401fdb7358cc8b5991918",
+            "keyword_lines": []
+          },
+          "status": "ok"
+        }
+      ],
+      "why": "lead:!hyperstrike"
+    },
+    {
+      "index": 22,
+      "id": "panic",
+      "name": "Panic",
+      "sources": [
+        {
+          "url": "https://nightbot.tv/t/panicapex/commands",
+          "type": "nightbot",
+          "data": {
+            "channel_id": "65d0e68d709e0dbaf55e57c9",
+            "display_name": "PanicApex",
+            "provider_id": "987218763",
+            "channel_updated_at": "2026-05-18T03:55:27.595Z",
+            "commands": "needs-rendered-page"
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://streamelements.com/panicapex/commands",
+          "type": "streamelements",
+          "data": {
+            "channel_id": "668cb844be506b8b7afca53c",
+            "display_name": "PanicApex",
+            "commands": {
+              "bootysweat": {
+                "reply": "time to eat this booty sweat",
+                "updated_at": "2026-03-29T05:33:05.446Z",
+                "enabled": true
+              },
+              "insta": {
+                "reply": "Check out Panicapex on Instagram: https://instagram.com/panicapex",
+                "updated_at": "2025-08-14T05:37:09.030Z",
+                "enabled": true
+              },
+              "instagram": {
+                "reply": "Check out Panicapex on Instagram: https://instagram.com/panicapex",
+                "updated_at": "2025-08-14T05:37:43.554Z",
+                "enabled": true
+              },
+              "justin": {
+                "reply": "Panic has looked like Justin Bieber ${count times} times.",
+                "updated_at": "2025-05-30T18:37:55.233Z",
+                "enabled": true
+              },
+              "ppsize": {
+                "reply": "${user} your pp size is ${random.1-18} inches POGGERS",
+                "updated_at": "2025-05-17T03:12:37.830Z",
+                "enabled": true
+              },
+              "sara": {
+                "reply": "the best apex player",
+                "updated_at": "2024-08-25T01:27:48.542Z",
+                "enabled": true
+              },
+              "subcount": {
+                "reply": "We are currently at ${channel.subs} subs. Thank you for the support 💜",
+                "updated_at": "2025-12-21T05:18:48.359Z",
+                "enabled": true
+              },
+              "tiktok": {
+                "reply": "Check out Panicapexx on TikTok: https://tiktok.com/@panicapexx",
+                "updated_at": "2025-08-14T05:38:50.967Z",
+                "enabled": true
+              },
+              "twitter": {
+                "reply": "Follow Panicapexx on Twitter: https://twitter.com/panicapexx",
+                "updated_at": "2025-08-14T05:40:29.895Z",
+                "enabled": true
+              },
+              "wrank": {
+                "reply": "$(user) is rank $(user.points_alltime_rank) on the all-time leaderboard",
+                "updated_at": "2025-05-30T02:13:08.512Z",
+                "enabled": true
+              }
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://b-gamers.net/apex-panic/",
+          "type": "bestgamers",
+          "data": {
+            "page_date": "2026-12-17",
+            "text_sha256": "f37b8f5b33a2acd5be3184971e9a484baa56842c3c9993620ae766a30d6855b4",
+            "keyword_lines": []
+          },
+          "status": "ok"
+        }
+      ],
+      "why": "lead:!tarantula"
+    },
+    {
+      "index": 28,
+      "id": "xynew",
+      "name": "Xynew",
+      "sources": [
+        {
+          "url": "https://nightbot.tv/t/xynew/commands",
+          "type": "nightbot",
+          "data": {
+            "channel_id": "61357e92c4961a217c4e7a9b",
+            "display_name": "Xynew",
+            "provider_id": "721464471",
+            "channel_updated_at": "2026-10-15T19:28:42.349Z",
+            "commands": "needs-rendered-page"
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://streamelements.com/xynew/commands",
+          "type": "streamelements",
+          "data": {
+            "channel_id": "6135aed12289e9c3b752acb4",
+            "display_name": "Xynew",
+            "commands": {
+              "ban": {
+                "reply": "/me ${touser} is now banned from chat",
+                "updated_at": "2022-05-23T18:32:04.231Z",
+                "enabled": true
+              },
+              "butt": {
+                "reply": "Xynew has said \"in my butt\" ${count} times.",
+                "updated_at": "2026-11-16T08:26:22.178Z",
+                "enabled": true
+              },
+              "clip": {
+                "reply": "$(customapi)",
+                "updated_at": "2026-11-21T03:52:40.177Z",
+                "enabled": true
+              },
+              "code": {
+                "reply": "ckouk3cu",
+                "updated_at": "2023-10-30T04:34:50.141Z",
+                "enabled": true
+              },
+              "coin": {
+                "reply": "${user} just flipped a coin! They got ${random.pick 'heads' 'tails'}! Congrats.",
+                "updated_at": "2023-05-16T06:48:33.323Z",
+                "enabled": true
+              },
+              "donate": {
+                "reply": "dont tip using the link",
+                "updated_at": "2023-01-12T04:23:57.729Z",
+                "enabled": true
+              },
+              "fight": {
+                "reply": "/me $(sender) is throwing hands🤜👊🤛 $(user)",
+                "updated_at": "2022-06-06T08:29:46.559Z",
+                "enabled": true
+              },
+              "gauntlet": {
+                "reply": "Scores here -> https://gauntletleague.com/",
+                "updated_at": "2023-08-17T00:09:16.543Z",
+                "enabled": true
+              },
+              "gotem": {
+                "reply": "${count} Orcs have been bamboozled by !squad  LUL",
+                "updated_at": "2023-01-30T00:52:19.511Z",
+                "enabled": true
+              },
+              "headset": {
+                "reply": "Razer Blackshark V3 Pro Wireless",
+                "updated_at": "2026-11-22T13:20:36.251Z",
+                "enabled": true
+              },
+              "hellofresh": {
+                "reply": "Subscribe to HelloFresh using my link to receive one free breakfast item per box while subscription is active {link} #ad",
+                "updated_at": "2023-11-20T12:11:39.401Z",
+                "enabled": false
+              },
+              "hype": {
+                "reply": "xynewCoffee xynewHeart xynewLockitin xynewCoffee xynewHeart xynewLockitin xynewCoffee xynewHeart xynewLockitin",
+                "updated_at": "2023-05-09T05:01:32.584Z",
+                "enabled": true
+              },
+              "lft": {
+                "reply": "https://x.com/Xynew_/status/1708604229999526136?s=20",
+                "updated_at": "2023-10-02T04:53:43.778Z",
+                "enabled": true
+              },
+              "nextrank": {
+                "reply": "${customapi}",
+                "updated_at": "2026-11-20T13:41:25.996Z",
+                "enabled": true
+              },
+              "passion": {
+                "reply": "Xynew has ${random.1-110}% PASSION today",
+                "updated_at": "2022-12-31T23:53:40.233Z",
+                "enabled": true
+              },
+              "pp": {
+                "reply": "${user} has a ${random.1-13} inch pp.",
+                "updated_at": "2022-10-09T13:30:31.761Z",
+                "enabled": true
+              },
+              "rps": {
+                "reply": "${sender} chooses ${random.pick rock, paper, scissors} ${user} chooses ${random.pick rock, paper, scissors}",
+                "updated_at": "2022-12-31T23:57:04.578Z",
+                "enabled": true
+              },
+              "schedule": {
+                "reply": "Pro Scrim calender. They will run as long as there is enough teams. https://eternalesports.club/pro/calendar",
+                "updated_at": "2026-11-23T22:56:37.295Z",
+                "enabled": true
+              },
+              "sense": {
+                "reply": "try !sensitivity ",
+                "updated_at": "2022-08-14T02:06:35.325Z",
+                "enabled": false
+              },
+              "sensitivity": {
+                "reply": "4-3 Classic No Deadzone\n",
+                "updated_at": "2022-08-14T02:06:35.998Z",
+                "enabled": false
+              },
+              "server": {
+                "reply": "$(urlfetch)",
+                "updated_at": "2023-03-03T07:51:21.706Z",
+                "enabled": true
+              },
+              "server$(urlfetch": {
+                "reply": "https://cmds.tas.gg/496832102/status)",
+                "updated_at": "2023-03-03T07:51:03.623Z",
+                "enabled": true
+              },
+              "shiton": {
+                "reply": "/me ${touser} got shit on",
+                "updated_at": "2022-06-02T07:42:04.508Z",
+                "enabled": true
+              },
+              "so": {
+                "reply": "Be sure to follow $(touser) at www.twitch.tv/$(touser) and support them! <3 <3 <3",
+                "updated_at": "2022-10-07T21:11:05.139Z",
+                "enabled": true
+              },
+              "sophie": {
+                "reply": "hello xynew do you change brightness on your monitor settings?",
+                "updated_at": "2024-10-11T23:21:04.640Z",
+                "enabled": false
+              },
+              "throwing": {
+                "reply": "Ok, how is saying just a word \"throwing\" as my first comment is legal. I just want to interact with the stream and I hope mods can look at the bright side not to see word on a irony side. Also, the function that showing you are new viewer is just a twitch thing. You can't blame me. Ignore the message then. I'm sorry if I make that mod have bad feeling on me. But I am here to clarify myself I am not a toxic chatter.",
+                "updated_at": "2023-05-19T11:47:25.882Z",
+                "enabled": true
+              },
+              "thylovelyrie": {
+                "reply": "You think you the shit you not even a fart.",
+                "updated_at": "2024-02-16T20:18:15.837Z",
+                "enabled": true
+              },
+              "time": {
+                "reply": "${time.America/Los_Angeles}",
+                "updated_at": "2022-10-31T17:53:06.872Z",
+                "enabled": true
+              },
+              "tori": {
+                "reply": "sux",
+                "updated_at": "2023-12-18T23:44:58.715Z",
+                "enabled": true
+              },
+              "unban": {
+                "reply": "/me ${touser} is now unbanned from chat",
+                "updated_at": "2023-01-07T10:23:04.416Z",
+                "enabled": true
+              },
+              "wrank": {
+                "reply": "/me ${user} is rank ${user.time_online_rank} for watchtime msglobSki",
+                "updated_at": "2022-10-24T21:44:37.192Z",
+                "enabled": true
+              }
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://b-gamers.net/apex-xynew/",
+          "type": "bestgamers",
+          "data": {
+            "page_date": "2026-12-09",
+            "text_sha256": "9270d231bd8effb5f63cd755a9c80c78ccc5d7eab1ce06c20a0f061c7bad53ea",
+            "keyword_lines": []
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://www.twitch.tv/xynew/clip/AlertRepleteShingleStrawBeary-OSZYwrjMoB1EJpQW",
+          "type": "manual",
+          "data": {
+            "note": "clip/page checked by daily Muse run, not auto-fetched"
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://www.twitch.tv/xynew/clip/JollyKnottySashimiCorgiDerp-ega6XYdMvCgkYkYX",
+          "type": "manual",
+          "data": {
+            "note": "clip/page checked by daily Muse run, not auto-fetched"
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://prosettings.net/players/xynew/",
+          "type": "manual",
+          "data": {
+            "note": "clip/page checked by daily Muse run, not auto-fetched"
+          },
+          "status": "ok"
+        }
+      ],
+      "why": "lead:!hyperstrike"
+    },
+    {
+      "index": 32,
+      "id": "lotr31",
+      "name": "LOTR31",
+      "sources": [
+        {
+          "url": "https://nightbot.tv/t/thelotr31/commands",
+          "type": "nightbot",
+          "data": {
+            "channel_id": "64705c610a88bd74489cf7a7",
+            "display_name": "TheLOTR31",
+            "provider_id": "779626558",
+            "channel_updated_at": "2026-12-17T23:08:06.770Z",
+            "commands": "needs-rendered-page"
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://b-gamers.net/apex-lotr31/",
+          "type": "bestgamers",
+          "data": {
+            "page_date": "2026-12-30",
+            "text_sha256": "73c895b8c35ad26999ce5ff0adeb6d801c36893a284377efc3f20eca2ea085a3",
+            "keyword_lines": []
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://clips.twitch.tv/ExcitedFastKimchiOMGScoots-LqLJ0TJMsx1Wvb0Z",
+          "type": "manual",
+          "data": {
+            "note": "clip/page checked by daily Muse run, not auto-fetched"
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://www.twitch.tv/thelotr31/clip/PricklyFaintEyeballUnSane-4LoOBmAbDgHbgpB2",
+          "type": "manual",
+          "data": {
+            "note": "clip/page checked by daily Muse run, not auto-fetched"
+          },
+          "status": "ok"
+        }
+      ],
+      "why": "lead:!settings"
+    },
+    {
+      "index": 38,
+      "id": "shooby",
+      "name": "Shooby",
+      "sources": [
+        {
+          "url": "https://nightbot.tv/t/shoobytooby/commands",
+          "type": "nightbot",
+          "data": {
+            "channel_id": "618b747e108ca2316c2f15d6",
+            "display_name": "Shoobytooby",
+            "provider_id": "187355793",
+            "channel_updated_at": "2026-12-07T04:20:09.776Z",
+            "commands": "needs-rendered-page"
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://streamelements.com/shoobytooby/commands",
+          "type": "streamelements",
+          "data": {
+            "channel_id": "618b78e01553296151eef5bc",
+            "display_name": "Shoobytooby",
+            "commands": {
+              "aah": {
+                "reply": "https://www.twitch.tv/shoobytooby/clip/ScaryObeseSushiSoonerLater-UoPQZIqQKprro9yw",
+                "updated_at": "2026-03-17T03:55:59.727Z",
+                "enabled": true
+              },
+              "algs": {
+                "reply": "${customapi}",
+                "updated_at": "2026-10-30T03:19:04.839Z",
+                "enabled": true
+              },
+              "ass": {
+                "reply": "$(user) has a ${random.pick 'GYAT DAMN ASS' 'pancake booty' 'gma booty' 'concave ass' 'big booooty judy' 'pls do some squats type ass'}",
+                "updated_at": "2023-02-22T04:47:18.536Z",
+                "enabled": true
+              },
+              "babies": {
+                "reply": "${user} just impreganted the absolute fuck out of ${random.chatter} with $(random 1-10) babies! Kreygasm",
+                "updated_at": "2023-02-22T04:52:46.456Z",
+                "enabled": true
+              },
+              "blinkers": {
+                "reply": "vibePls wideVIBE vibePls wideVIBE vibePls wideVIBE vibePls wideVIBE vibePls wideVIBE",
+                "updated_at": "2026-02-23T19:07:36.819Z",
+                "enabled": true
+              },
+              "boob": {
+                "reply": "$(user) has the boob size of ${random.pick ‘32D’ ‘36DD’ ‘40F’ ‘34C’ ‘36A’ ‘40G’ ‘38C’ ‘32AA’ ‘38Z’ '36I'}",
+                "updated_at": "2023-02-22T05:09:45.484Z",
+                "enabled": true
+              },
+              "bricked": {
+                "reply": "$(user) is $(random 1-100)% bricked! 🧱",
+                "updated_at": "2023-02-22T05:15:12.697Z",
+                "enabled": true
+              },
+              "caution": {
+                "reply": "“you a bitch” https://www.twitch.tv/shoobytooby/clip/FilthyPlacidAsparagusKappaWealth-SkPybp8qgIQAXq8o",
+                "updated_at": "2026-08-15T23:42:42.010Z",
+                "enabled": true
+              },
+              "champs": {
+                "reply": "see you guys at japan come support stallions if you can if not watch us win on stream much love to all",
+                "updated_at": "2026-11-03T02:14:48.290Z",
+                "enabled": true
+              },
+              "clip": {
+                "reply": "$(customapi)",
+                "updated_at": "2023-08-18T22:57:25.132Z",
+                "enabled": true
+              },
+              "code": {
+                "reply": "When you have selected your products for purchase, enter \"shooby123\" into the “Enter Promo Code” box at the checkout screen and apply it to your purchase. You will know the code has been applied correctly when you see it added to your purchase details > https://store.ea.com/apex-legends/en",
+                "updated_at": "2025-10-07T08:09:12.192Z",
+                "enabled": true
+              },
+              "cord": {
+                "reply": "If you would like to join the discord , click this link -> https://discord.gg/Dm8QSU8wnZ",
+                "updated_at": "2026-01-12T21:04:54.351Z",
+                "enabled": true
+              },
+              "decoy": {
+                "reply": "\"1v3 them like a mirage\"",
+                "updated_at": "2026-09-25T00:31:50.533Z",
+                "enabled": true
+              },
+              "dj": {
+                "reply": "https://www.twitch.tv/shoobytooby/clip/WiseObservantTigerANELE-Ct45H8PtPjWLiP9S",
+                "updated_at": "2026-07-22T00:58:34.129Z",
+                "enabled": true
+              },
+              "dono": {
+                "reply": "https://www.paypal.com/paypalme/chasevasquez49 tax free dono click here and choose friends and family!",
+                "updated_at": "2026-12-25T05:26:39.165Z",
+                "enabled": true
+              },
+              "eepy": {
+                "reply": "$(user) is $(random 1-100)% eepy!",
+                "updated_at": "2026-01-18T02:48:28.054Z",
+                "enabled": true
+              },
+              "faceit": {
+                "reply": "https://www.faceit.com/en/watch/matches/695bfe5a43ae2ce034795ace/ALGS-2026-Championship-Match",
+                "updated_at": "2026-01-17T01:53:07.580Z",
+                "enabled": true
+              },
+              "factor": {
+                "reply": "Use code FACTORSE36591 for 50% off your first box at https://strms.net/factor75_shoobytooby",
+                "updated_at": "2023-05-02T04:17:01.371Z",
+                "enabled": false
+              },
+              "factor75": {
+                "reply": "use this link -> https://strms.net/factor75_shoobytooby or click the \"factor75\" panel for 50% your next meal!",
+                "updated_at": "2023-05-21T00:41:26.511Z",
+                "enabled": false
+              },
+              "faded": {
+                "reply": "$(touser) is ${random.1-100}% faded rn shooby1Smokingpacks",
+                "updated_at": "2024-08-19T06:53:02.055Z",
+                "enabled": true
+              },
+              "fmk": {
+                "reply": "${user} has fucked ${random.chatter} married ${random.chatter} and killed ${random.chatter}! TehePelo",
+                "updated_at": "2023-02-22T04:53:59.448Z",
+                "enabled": true
+              },
+              "fml": {
+                "reply": "BOT KILLED ME",
+                "updated_at": "2026-04-27T00:25:30.020Z",
+                "enabled": true
+              },
+              "gamesir": {
+                "reply": "https://www.youtube.com/watch?v=zeYt0hfizgs&t=30s",
+                "updated_at": "2026-10-21T01:12:09.978Z",
+                "enabled": true
+              },
+              "gift": {
+                "reply": "Gift subs for them, 35% off for you. Get 35% off 5+ gift subs until November 30 at 4 PM PST",
+                "updated_at": "2026-11-28T05:37:57.841Z",
+                "enabled": true
+              },
+              "graphics": {
+                "reply": "Graphics settings for PC! https://www.twitch.tv/shoobytooby/clip/SuspiciousTriumphantLeopardHeyGuys-EobsrVH-M4MoQLHA",
+                "updated_at": "2026-01-17T23:40:21.681Z",
+                "enabled": true
+              },
+              "grippy": {
+                "reply": "$(user) has a ${random.pick 'Gorilla grip' 'Grippy until proven innocent' 'psych ward sock grip' 'Voluptuous mega grip' 'No grip havin ass' 'Grip reaper'}",
+                "updated_at": "2023-02-22T05:04:39.487Z",
+                "enabled": true
+              },
+              "hal": {
+                "reply": "\"chall me like a man pot head\" - hal, 2026",
+                "updated_at": "2026-04-28T01:24:13.911Z",
+                "enabled": true
+              },
+              "hellofresh": {
+                "reply": "Use code POGHF106809 for 16 Free Meals plus Free Shipping at https://strms.net/hellofresh_shoobytooby #ad",
+                "updated_at": "2023-06-01T05:00:00.917Z",
+                "enabled": false
+              },
+              "help": {
+                "reply": "https://www.twitch.tv/shoobytooby/clip/FlirtyBetterFloofBigBrother-DkfhHgMqQwB0qOFs",
+                "updated_at": "2026-02-13T21:18:22.649Z",
+                "enabled": true
+              },
+              "hooby": {
+                "reply": "hooby, please stop griefing ImperialHal and focus on playing as a teammate. Constantly sabotaging plays, disrupting communication, or making decisions that hurt the team’s chances only creates unnecessary frustration and makes the game less enjoyable for everyone involved. Competitive success comes from cooperation, trust, and working toward the same goal. Even if there are disagreements, it’s better to handle them respectfully and keep the focus on improving and winning together",
+                "updated_at": "2026-06-07T05:34:54.945Z",
+                "enabled": true
+              },
+              "horny": {
+                "reply": "$(touser) is ${random.1-100}% horny Kreygasm",
+                "updated_at": "2024-08-14T19:27:11.412Z",
+                "enabled": true
+              },
+              "hugo": {
+                "reply": "hugoDance hugoDance hugoDance hugoDance hugoDance hugoDance hugoDance hugoDance hugoDance hugoDance hugoDance hugoDance hugoDance hugoDance hugoDance hugoDance",
+                "updated_at": "2026-02-20T00:33:29.483Z",
+                "enabled": true
+              },
+              "igl": {
+                "reply": "Skittle",
+                "updated_at": "2026-12-17T19:02:36.062Z",
+                "enabled": true
+              },
+              "joba": {
+                "reply": "Console friend group",
+                "updated_at": "2026-02-11T20:48:38.492Z",
+                "enabled": true
+              },
+              "launch": {
+                "reply": "+fps_max 240 -dev -fullscreen -high +cl_fovscale 1.7 +mat_compressedtextures 1 +cl_ragdoll_collide 0 +mat_disable_fancy_blending 1 -forcenovsync",
+                "updated_at": "2026-11-03T18:10:59.852Z",
+                "enabled": true
+              },
+              "maps": {
+                "reply": "${customapi}",
+                "updated_at": "2026-07-21T04:15:59.659Z",
+                "enabled": true
+              },
+              "mobile": {
+                "reply": "For users on mobile use this link to subscribe or gift without paying the mobile tax! https://www.twitch.tv/subs/shoobytooby",
+                "updated_at": "2024-12-07T00:11:39.910Z",
+                "enabled": true
+              },
+              "muted": {
+                "reply": "Shooby has been muted ${count} times",
+                "updated_at": "2026-02-16T03:12:19.735Z",
+                "enabled": true
+              },
+              "notreal": {
+                "reply": "Naughty has not been real ${count notreal} times.",
+                "updated_at": "2026-01-20T02:35:59.831Z",
+                "enabled": true
+              },
+              "now": {
+                "reply": "$(customapi)",
+                "updated_at": "2026-12-08T18:07:13.286Z",
+                "enabled": true
+              },
+              "olives": {
+                "reply": "what are the point of olives",
+                "updated_at": "2026-03-10T23:11:47.267Z",
+                "enabled": true
+              },
+              "omg": {
+                "reply": "https://www.twitch.tv/shoobytooby/clip/ShortBrightStinkbugDatSheffy-RhKG9cmzYTAk7wGi",
+                "updated_at": "2026-06-29T16:12:03.668Z",
+                "enabled": true
+              },
+              "paypal": {
+                "reply": "https://www.paypal.com/paypalme/chasevasquez49 tax free dono, choose friends and family if you want me to see the full amount!",
+                "updated_at": "2026-12-25T05:27:10.343Z",
+                "enabled": true
+              },
+              "pet": {
+                "reply": "${user} and ${random.chatter} decided to get $(random 0-10) kitties, $(random 0-10) doggies, $(random 0-10) feesh, and $(random 0-10) hampters",
+                "updated_at": "2026-06-27T15:59:16.540Z",
+                "enabled": true
+              },
+              "pin": {
+                "reply": "Hey $(touser)! Check the pinned message, the info you are looking for is there.",
+                "updated_at": "2026-03-06T23:45:35.507Z",
+                "enabled": true
+              },
+              "pl": {
+                "reply": "https://eternalesports.club/pro/calendar",
+                "updated_at": "2026-04-07T23:58:07.404Z",
+                "enabled": true
+              },
+              "prime": {
+                "reply": "Do you find yourself bored in other streams? Streamer ignoring you? Have Amazon Prime and want to sub for free? Link your account to https://twitch.amazon.com/prime and go to twitch.tv/Shoobytooby/subscribe",
+                "updated_at": "2026-11-13T09:04:15.575Z",
+                "enabled": true
+              },
+              "rat": {
+                "reply": "shoobyRATatooby shooby1RAT shooby1RAT shooby1RAT shooby1RAT shooby1RAT shooby1RAT",
+                "updated_at": "2026-04-26T23:19:00.989Z",
+                "enabled": true
+              },
+              "recap": {
+                "reply": "${customapi}",
+                "updated_at": "2026-11-15T03:35:30.894Z",
+                "enabled": true
+              },
+              "redbull": {
+                "reply": "me and delroar are part of the duo content creator tournament",
+                "updated_at": "2026-12-04T04:54:25.895Z",
+                "enabled": true
+              },
+              "res": {
+                "reply": "1920x1200",
+                "updated_at": "2026-09-27T22:48:22.751Z",
+                "enabled": true
+              },
+              "respect": {
+                "reply": "Respect Shooby. Respect his teammates. Respect the chat. And respect the mods.",
+                "updated_at": "2025-06-04T03:04:02.889Z",
+                "enabled": true
+              },
+              "reticle": {
+                "reply": "default reticle",
+                "updated_at": "2026-01-30T03:03:34.700Z",
+                "enabled": true
+              },
+              "rizz": {
+                "reply": "$(user) ${random.pick 'has no rizz  LUL  ' 'has negative rizz  ' 'is the RIZZGOD  GlitchLit  ' 'is the out of pocket rizzler ' ' has poopoocaca rizz  WutFace  '}",
+                "updated_at": "2026-08-02T20:37:26.239Z",
+                "enabled": true
+              },
+              "rp": {
+                "reply": "$(urlfetch)",
+                "updated_at": "2026-09-20T04:28:42.839Z",
+                "enabled": true
+              },
+              "s2": {
+                "reply": "PewPewPew PewPewPew PewPewPew PewPewPew PewPewPew",
+                "updated_at": "2026-04-21T01:54:35.535Z",
+                "enabled": true
+              },
+              "scrims": {
+                "reply": "A thundering herd of majestic stallions charges across the polished marble floor of a grand sundrenched apex lobby. STAL:",
+                "updated_at": "2026-08-17T22:45:27.270Z",
+                "enabled": true
+              },
+              "shotglass": {
+                "reply": "https://www.youtube.com/shorts/bJuOMOED1aI",
+                "updated_at": "2026-05-14T02:30:07.755Z",
+                "enabled": true
+              },
+              "sikez": {
+                "reply": "https://clips.twitch.tv/FreezingEsteemedStarlingAsianGlow-uJyO0EBbF9ymtFLu",
+                "updated_at": "2026-01-27T04:05:41.227Z",
+                "enabled": true
+              },
+              "siri": {
+                "reply": "https://www.twitch.tv/shoobytooby/clip/ResourcefulNastyHedgehogTwitchRaid-ug-yZJrYw7jpI9KM?filter=clips&range=all",
+                "updated_at": "2026-06-10T16:43:21.330Z",
+                "enabled": true
+              },
+              "sniper": {
+                "reply": "${user} your target is ${random.chatter} you shoot, ${random.pick 'and you missed sewiouswee You are FIRED' 'ACHOO! you sneezed and took out a really cool bird instead' 'your mission was successful' 'damn sun you miss hitting the target in their big toe they survive' 'but then you wake up and realize it was all a dream' 'of course you hit it. yay. congrats. go you.' 'YASSSSSS YOU DID IT, YOU GOT EM FallWinning '}",
+                "updated_at": "2024-08-03T05:09:10.658Z",
+                "enabled": true
+              },
+              "spank": {
+                "reply": "\"I'm going to fucking spank you, like badly\" - naughty, 2026 https://www.twitch.tv/shoobytooby/clip/HyperCulturedNostrilAMPTropPunch-fks6nM4y-2pxYcaY",
+                "updated_at": "2026-06-23T20:50:10.341Z",
+                "enabled": true
+              },
+              "stretch": {
+                "reply": "Put this in launch options: +mat_letterbox_aspect_goal 0 +mat_letterbox_aspect_threshold 0 +building_cubemaps 1",
+                "updated_at": "2025-06-11T00:52:24.761Z",
+                "enabled": true
+              },
+              "sub": {
+                "reply": "I am trying to reach partner plus Level 1 (100 non gifted subs) this month which would get me a 60/40 split on subs . If you would like to help me get there visit this link ->  https://www.twitch.tv/subs/shoobytooby . All support is great support!",
+                "updated_at": "2026-11-03T18:31:29.242Z",
+                "enabled": true
+              },
+              "subcount": {
+                "reply": "${channel} currently has ${channel.subs} Subscribers!",
+                "updated_at": "2026-09-09T00:08:45.955Z",
+                "enabled": true
+              },
+              "taco": {
+                "reply": "MercyWing1 shooby1TACO MercyWing2 RIP Taco, best hamster to ever do it MercyWing1 shooby1TACO MercyWing2",
+                "updated_at": "2024-01-09T03:01:18.979Z",
+                "enabled": true
+              },
+              "talm": {
+                "reply": "\"can you repeat the last 15 seconds, sorry i was laughing\"",
+                "updated_at": "2026-06-09T16:18:08.114Z",
+                "enabled": true
+              },
+              "team": {
+                "reply": "Shooby is currently teaming with stallions. Alb, Skittles & Duvy as coach.",
+                "updated_at": "2026-11-18T05:24:56.813Z",
+                "enabled": true
+              },
+              "teammates": {
+                "reply": "${user} got qued up with ${random.chatter} and ${random.chatter} ...... good luck  DarkMode",
+                "updated_at": "2024-07-28T02:54:05.631Z",
+                "enabled": true
+              },
+              "tlaw": {
+                "reply": "LOL",
+                "updated_at": "2026-04-26T23:15:41.990Z",
+                "enabled": true
+              },
+              "tweak": {
+                "reply": "Shooby you been caught tweaking ${count} times.",
+                "updated_at": "2026-06-06T02:34:47.826Z",
+                "enabled": true
+              },
+              "welcome": {
+                "reply": "Welcome raiders! shooby1Boogie shooby1Jiggyskelly shooby1Boogie shooby1Jiggyskelly shooby1Boogie shooby1Jiggyskelly shooby1Blob shooby1Blob shooby1Blob shooby1Blob shooby1Blob shooby1Blob shooby1Boogie shooby1Jiggyskelly shooby1Boogie shooby1Jiggyskelly shooby1Boogie shooby1Jiggyskelly",
+                "updated_at": "2026-06-25T15:34:33.113Z",
+                "enabled": true
+              },
+              "yt": {
+                "reply": "https://www.youtube.com/channel/UCN39x4J8SaSRkfyfSRRZJaw",
+                "updated_at": "2026-01-04T03:15:38.806Z",
+                "enabled": true
+              }
+            }
+          },
+          "status": "ok"
+        }
+      ],
+      "why": "lead:!gamesir"
+    },
+    {
+      "index": 12,
+      "id": "kazakh",
+      "name": "kazakh",
+      "sources": [
+        {
+          "url": "https://nightbot.tv/t/kazakh/commands",
+          "type": "nightbot",
+          "data": {
+            "channel_id": "5ed69d7e294286280459357f",
+            "display_name": "Kazakh",
+            "provider_id": "476772053",
+            "channel_updated_at": "2026-12-16T14:50:25.485Z",
+            "commands": "needs-rendered-page"
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://b-gamers.net/apex-kazakh/",
+          "type": "bestgamers",
+          "data": {
+            "page_date": "2026-10-30",
+            "text_sha256": "9a7f53ead1be5e380373c1f53df5436b48d81becc11cf92aa4a2fcd7feef265a",
+            "keyword_lines": [
+              "TRUTHEAR レビューを見る Amazonで検索 楽天で検索 kazakh選手の感度・設定 感度設定 ゲーム内感度 0.7 エイム時感度 1.0 マウス加速 オフ マウス反転 オフ 感度履歴 マウス設定 DPI 1600 eDPI 1120 ポーリングレート – Windows感度 4 / 11 ポーリングレートについて 現在、複数の記事にてポーリングレートが「1000hz」「500hz」等、以前のマウスの設定を引き継いでる数値の場合があります。",
+              "eDPIはDPIにそのゲーム内感度を掛けた数値で、その設定が高ければ「ハイセンシ」低ければ「ローセンシ」となります。",
+              "いくら感度が高くてもマウス自体のDPIが低ければハイセンシにはなりません。",
+              "APEXプロのeDPIの平均値が1200付近なので、迷った時は「1200÷自分のマウスのDPI」の辺りからゲーム内感度を探っていくといいかもしれません。"
+            ]
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://clips.twitch.tv/IronicHardPigeonSquadGoals-yjK3DAK2e9cniII9",
+          "type": "manual",
+          "data": {
+            "note": "clip/page checked by daily Muse run, not auto-fetched"
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://www.twitch.tv/kazakh/clip/SparklyTolerantScorpionCoolStoryBob-eYAs4IMeonUuDgbm",
+          "type": "manual",
+          "data": {
+            "note": "clip/page checked by daily Muse run, not auto-fetched"
+          },
+          "status": "ok"
+        }
+      ],
+      "why": "lead:page"
+    },
+    {
+      "index": 53,
+      "id": "staynaughty",
+      "name": "StayNaughty",
+      "sources": [
+        {
+          "url": "https://b-gamers.net/apex-staynaughty/",
+          "type": "bestgamers",
+          "data": {
+            "page_date": "2026-10-29",
+            "text_sha256": "a50a82388738a96d5d908fe03eeb242054d43e6901169ea4e6baa4eff1299313",
+            "keyword_lines": []
+          },
+          "status": "ok"
+        }
+      ],
+      "why": "lead:page"
+    },
+    {
+      "index": 1,
+      "id": "jesko",
+      "name": "Jesko",
+      "sources": [
+        {
+          "url": "https://nightbot.tv/t/jeskoesk/commands",
+          "type": "nightbot",
+          "data": {
+            "channel_id": "68a7e6d50106b63fb24a0d90",
+            "display_name": "Jeskoesk",
+            "provider_id": "730574728",
+            "channel_updated_at": "2026-11-30T15:00:38.744Z",
+            "commands": "needs-rendered-page"
+          },
+          "status": "ok"
+        }
+      ],
+      "why": "rotation"
+    },
+    {
+      "index": 2,
+      "id": "walking-l",
+      "name": "Walking_L",
+      "sources": [],
+      "why": "rotation"
+    },
+    {
+      "index": 3,
+      "id": "effect",
+      "name": "Effect",
+      "sources": [
+        {
+          "url": "https://nightbot.tv/t/effect/commands",
+          "type": "nightbot",
+          "data": {
+            "channel_id": "60e3cab486c0333be2adaa1f",
+            "display_name": "Effect",
+            "provider_id": "480415475",
+            "channel_updated_at": "2026-12-26T18:08:11.542Z",
+            "commands": "needs-rendered-page"
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://streamelements.com/effect/commands",
+          "type": "streamelements",
+          "data": {
+            "channel_id": "5c85119feee35753a437f9e9",
+            "display_name": "EFFECT",
+            "commands": {}
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://b-gamers.net/apex-effect/",
+          "type": "bestgamers",
+          "data": {
+            "page_date": "2026-11-28",
+            "text_sha256": "0e257b25ef70c54200d66ad4534f7294fd17bcae6a0a1fd795927463073e604e",
+            "keyword_lines": []
+          },
+          "status": "ok"
+        }
+      ],
+      "why": "rotation"
+    },
+    {
+      "index": 5,
+      "id": "unlucky",
+      "name": "unlucky",
+      "sources": [
+        {
+          "url": "https://streamelements.com/vunlucky/commands",
+          "type": "streamelements",
+          "data": {
+            "channel_id": "5d0bc18fcde72e443ed35312",
+            "display_name": "vUnlucky",
+            "commands": {
+              "3030": {
+                "reply": "https://clips.twitch.tv/HeartlessEnticingOpossumMikeHogu-_vmvtSZPOEWH37LE",
+                "updated_at": "2023-11-06T20:03:43.392Z",
+                "enabled": true
+              },
+              "7tv": {
+                "reply": "You dont know what all the weird words in chat mean? get yourself 7tv and you will understand. It's an extension for google chrome and makes your life so much better. Click link here -> https://7tv.app/ You're mobile nerd? fret no longer, there is an app called Chatsen out there that supports 7tv emotes on mobile -> https://chatsen.app/",
+                "updated_at": "2022-03-01T21:09:28.401Z",
+                "enabled": true
+              },
+              "advice": {
+                "reply": "You rotate too late Look TSM they are always like the first to rotate and to take one of the best spot I think at this level y’all should more concerned about jumping close to a becon, learn different path of the next zone, and pre-shot zone. I’m not a god on apex but I’use to watch a lot of pro playing So I just teaching or anything I’m just telling you what I saw from TSM.. NRG ..C9 Clueless",
+                "updated_at": "2022-03-25T18:17:51.836Z",
+                "enabled": true
+              },
+              "advice2": {
+                "reply": "You killed TSM Gg you listen to my advice I gave you a few times ago. Now you have Become stronger I’m proud",
+                "updated_at": "2022-04-12T16:19:31.198Z",
+                "enabled": true
+              },
+              "advice3": {
+                "reply": "alliance pulled halt zu wenig dmg raus, die sollten dich LAN subben lassen statt hakis PepoG",
+                "updated_at": "2022-04-23T13:40:50.666Z",
+                "enabled": true
+              },
+              "age": {
+                "reply": "19",
+                "updated_at": "2024-02-07T12:10:22.603Z",
+                "enabled": true
+              },
+              "aim": {
+                "reply": "https://clips.twitch.tv/ClearSpicyJamTBTacoRight-80GCgSTh8YBE88Zh",
+                "updated_at": "2023-08-21T14:17:56.608Z",
+                "enabled": true
+              },
+              "alliance": {
+                "reply": "https://twitter.com/JustxUnlucky/status/1754525141617291292",
+                "updated_at": "2024-02-05T18:42:45.303Z",
+                "enabled": true
+              },
+              "animegrills": {
+                "reply": "https://clips.twitch.tv/DrabNaiveVelociraptorRlyTho-YXKvXoeGf7qbLlJ1",
+                "updated_at": "2022-08-16T06:30:26.396Z",
+                "enabled": true
+              },
+              "anystats": {
+                "reply": "$(customapi)",
+                "updated_at": "2024-05-29T16:51:16.215Z",
+                "enabled": true
+              },
+              "asdf": {
+                "reply": "/timeout ${sender} ${random.10-10000} You were baited into the !asdf lol",
+                "updated_at": "2024-05-29T13:11:59.022Z",
+                "enabled": true
+              },
+              "backseat": {
+                "reply": "Chat has backseated Anlacki ${count backseat} times already. Why are they not pred yet tho? vunlucKyHEHE",
+                "updated_at": "2022-02-12T16:14:25.153Z",
+                "enabled": true
+              },
+              "bait": {
+                "reply": "/me https://clips.twitch.tv/GleamingDarkSardineSpicyBoy-FUiF4lelGB1FEqZg",
+                "updated_at": "2024-05-10T13:31:25.267Z",
+                "enabled": true
+              },
+              "ban": {
+                "reply": "${user} has been banned vunlucKyHEHE",
+                "updated_at": "2022-01-31T17:41:52.928Z",
+                "enabled": true
+              },
+              "ben": {
+                "reply": "https://clips.twitch.tv/NeighborlyMiniatureChowderBCouch-9dk_qtE9te_FjDJ5",
+                "updated_at": "2023-04-28T18:19:56.491Z",
+                "enabled": true
+              },
+              "big": {
+                "reply": "https://clips.twitch.tv/MotionlessHelplessCobraVoteNay-6zdIegZhtezOLSk-",
+                "updated_at": "2022-10-31T18:51:23.016Z",
+                "enabled": true
+              },
+              "bionic": {
+                "reply": "british",
+                "updated_at": "2023-08-28T12:57:53.246Z",
+                "enabled": true
+              },
+              "birthday": {
+                "reply": "16. January",
+                "updated_at": "2022-01-07T20:09:45.142Z",
+                "enabled": true
+              },
+              "bottle": {
+                "reply": "https://clips.twitch.tv/OriginalUnusualKiwiNomNom-H_A59s7_ecVUrA5A",
+                "updated_at": "2022-07-05T22:59:28.285Z",
+                "enabled": true
+              },
+              "bp": {
+                "reply": "/me i see panda and i see allen > makes me horny instead MHMM",
+                "updated_at": "2024-05-28T15:24:45.257Z",
+                "enabled": true
+              },
+              "bracket": {
+                "reply": "https://battlefy.com/apex-legends-global-series-year-4/pro-league-split-1/north-america/6536ed75455e500ecaa96fcb/round/0/match/0/results",
+                "updated_at": "2024-01-21T14:21:35.373Z",
+                "enabled": true
+              },
+              "cfg": {
+                "reply": "No config files are being altered here NOPERS",
+                "updated_at": "2023-01-29T19:30:01.595Z",
+                "enabled": true
+              },
+              "chanel": {
+                "reply": "CatBite",
+                "updated_at": "2023-08-15T13:51:37.453Z",
+                "enabled": true
+              },
+              "clip": {
+                "reply": "$(customapi)",
+                "updated_at": "2024-05-20T19:58:07.250Z",
+                "enabled": true
+              },
+              "cockcheck": {
+                "reply": "${user} had their COCK checked and its $(random.pick 'HARD RN peepoHappy''SOFT RN peepoSad')",
+                "updated_at": "2023-05-07T19:22:17.897Z",
+                "enabled": true
+              },
+              "colorblind": {
+                "reply": "I play on Deuteranopia settings",
+                "updated_at": "2024-02-07T12:13:06.191Z",
+                "enabled": true
+              },
+              "commands": {
+                "reply": "You can find a list of all commands here https://streamelements.com/vunlucky/commands",
+                "updated_at": "2022-02-27T17:10:21.238Z",
+                "enabled": true
+              },
+              "controller": {
+                "reply": "PS4 Void Gaming (no paddles / no KontrolFreek) | Claw | Button Puncher | Toggle crouch",
+                "updated_at": "2024-05-28T18:47:20.547Z",
+                "enabled": true
+              },
+              "cook": {
+                "reply": "${user} is gonna go cook now PeepoChef",
+                "updated_at": "2022-04-07T18:13:52.240Z",
+                "enabled": true
+              },
+              "cousin": {
+                "reply": "https://clips.twitch.tv/WittyZealousCheetahTheTarFu-lqmb9ezFQgIFBsFI",
+                "updated_at": "2023-07-31T17:02:28.773Z",
+                "enabled": true
+              },
+              "crackback": {
+                "reply": "https://clips.twitch.tv/EvilBlatantTildeNerfRedBlaster-CVhw6pZdPYJTwhnx",
+                "updated_at": "2022-11-06T13:26:50.947Z",
+                "enabled": true
+              },
+              "delay": {
+                "reply": "10 min delay",
+                "updated_at": "2022-11-20T16:47:59.254Z",
+                "enabled": true
+              },
+              "discord": {
+                "reply": "https://discord.gg/NvWcrUTKrv",
+                "updated_at": "2021-08-07T11:02:19.302Z",
+                "enabled": true
+              },
+              "elex": {
+                "reply": "https://www.twitch.tv/vunlucky/clip/MiniatureFilthyYakinikuStoneLightning-2Jb3c2UGLeuqLp2R",
+                "updated_at": "2022-04-13T16:25:10.221Z",
+                "enabled": true
+              },
+              "elex2": {
+                "reply": "https://www.twitch.tv/elex420/clip/IronicCallousQueleaGOWSkull-N8KrMdm6wXEvrjrh?filter=clips&range=7d&sort=time",
+                "updated_at": "2022-10-23T10:07:14.576Z",
+                "enabled": true
+              },
+              "eng": {
+                "reply": "Please speak English. Tal engelsk, tak. alstublieft Engels spreken. Parlez Anglais, s'il vous plaît. Deutsch ist auch ok lol. Να μιλάτε αγγλικά παρακαλώ. Per favore parla in inglese. 英語で話してください。 영어로 말 해주세요. Proszę mów po angielsku. Por favor, fale Inglês. Пожалуйста, говорите по-английски. Por favor, hable Inglés. Vänligen tala engelska, ألطفا توی چت فقط انگلیسی تایپ کنید. Vær så snill å snakk engelsk. 請說英語。فقط انگلیسی لطفاً Только английский. Lütfen ingilizce konuş.",
+                "updated_at": "2024-02-07T12:14:08.793Z",
+                "enabled": true
+              },
+              "enki": {
+                "reply": "elex is his biggest fan pepeL",
+                "updated_at": "2022-08-15T21:18:17.055Z",
+                "enabled": true
+              },
+              "eva": {
+                "reply": "https://clips.twitch.tv/ViscousFilthyFerretRitzMitz-QIKL-KmX2Li2yqCo",
+                "updated_at": "2022-10-27T10:31:17.136Z",
+                "enabled": true
+              },
+              "ewc": {
+                "reply": "$(urlfetch)",
+                "updated_at": "2024-05-26T18:32:53.837Z",
+                "enabled": true
+              },
+              "eyes": {
+                "reply": "2 green eyes",
+                "updated_at": "2022-07-22T14:07:03.115Z",
+                "enabled": true
+              },
+              "feet": {
+                "reply": "https://clips.twitch.tv/AggressivePolishedPorcupineCurseLit-FbGXfVcPVsLK_bOb",
+                "updated_at": "2022-10-26T08:50:29.574Z",
+                "enabled": true
+              },
+              "fill": {
+                "reply": "${1} ${1} ${1} ${1} ${1} ${1} ${1} ${1} ${1} ${1} ${1} ${1} ${1} ${1} ${1} ${1} ${1} ${1} ${1} ${1} ${1} ${1} ${1} ${1} ${1} ${1} ${1}",
+                "updated_at": "2024-04-23T21:58:52.949Z",
+                "enabled": true
+              },
+              "first": {
+                "reply": "${customapi}",
+                "updated_at": "2022-08-12T15:28:08.327Z",
+                "enabled": true
+              },
+              "flanzi": {
+                "reply": "My real Hero, he showed me how to play Apex. Im thankfull vunlucKyLOVE",
+                "updated_at": "2022-01-07T21:14:08.217Z",
+                "enabled": true
+              },
+              "flanzi2": {
+                "reply": "https://clips.twitch.tv/AgitatedHedonisticMushroomAsianGlow-zsdPMJsg9FEm0uV9",
+                "updated_at": "2022-11-22T18:17:17.166Z",
+                "enabled": true
+              },
+              "flanzi3": {
+                "reply": "https://clips.twitch.tv/AggressivePatientQuailOSfrog-vEpDKgDRIB2-VZRN",
+                "updated_at": "2024-06-01T15:03:49.859Z",
+                "enabled": true
+              },
+              "flanzi4": {
+                "reply": "My bad",
+                "updated_at": "2024-05-16T19:35:31.321Z",
+                "enabled": true
+              },
+              "flong": {
+                "reply": "Ong's Flong",
+                "updated_at": "2022-11-07T13:00:21.990Z",
+                "enabled": true
+              },
+              "flubby": {
+                "reply": "Unluckys Daddy vunlucKyEYES",
+                "updated_at": "2022-02-02T14:30:41.683Z",
+                "enabled": true
+              },
+              "followers": {
+                "reply": "We currently have ${channel.followers} Followers <3",
+                "updated_at": "2024-02-07T12:34:34.307Z",
+                "enabled": true
+              },
+              "fov": {
+                "reply": "110",
+                "updated_at": "2021-09-28T18:28:10.254Z",
+                "enabled": true
+              },
+              "from": {
+                "reply": "Austria",
+                "updated_at": "2021-04-02T15:49:02.865Z",
+                "enabled": true
+              },
+              "fuse": {
+                "reply": "https://clips.twitch.tv/ArtsyThirstySpiderHassaanChop-rprzQ6NwVIYzPtrf",
+                "updated_at": "2023-09-13T18:39:22.224Z",
+                "enabled": true
+              },
+              "games": {
+                "reply": "/me ${customapi}",
+                "updated_at": "2024-06-02T17:07:35.677Z",
+                "enabled": true
+              },
+              "german": {
+                "reply": "if you wanna german speaking apex streamer we can recommend flong Flanzinho fury",
+                "updated_at": "2022-12-23T14:21:53.236Z",
+                "enabled": true
+              },
+              "gf": {
+                "reply": "snabz",
+                "updated_at": "2022-06-08T15:08:31.778Z",
+                "enabled": true
+              },
+              "go": {
+                "reply": "peepoAllianceCheer  peepoAlliance peepoAllianceCheer  peepoAlliance peepoAllianceCheer  peepoAlliance peepoAllianceCheer  peepoAlliance peepoAllianceCheer  peepoAlliance peepoAllianceCheer  peepoAlliance peepoAllianceCheer  peepoAlliance peepoAllianceCheer  peepoAlliance peepoAllianceCheer  peepoAlliance peepoAllianceCheer  peepoAlliance peepoAllianceCheer  peepoAlliance peepoAllianceCheer  peepoAlliance peepoAllianceCheer  peepoAlliance peepoAllianceCheer  peepoAlliance peepoAllianceCheer ",
+                "updated_at": "2024-02-07T12:45:26.548Z",
+                "enabled": true
+              },
+              "grip": {
+                "reply": "Claw",
+                "updated_at": "2024-02-07T12:23:36.758Z",
+                "enabled": true
+              },
+              "hah": {
+                "reply": "${sender} HAH",
+                "updated_at": "2024-05-30T17:10:35.868Z",
+                "enabled": true
+              },
+              "handreveal": {
+                "reply": "https://clips.twitch.tv/AmusedIronicFennelTheRinger-PQA78MtvCuWpYavr",
+                "updated_at": "2022-11-07T13:31:16.330Z",
+                "enabled": true
+              },
+              "headset": {
+                "reply": "HyperX CloudX",
+                "updated_at": "2022-05-26T11:50:55.505Z",
+                "enabled": true
+              },
+              "height": {
+                "reply": "179 cm",
+                "updated_at": "2022-01-07T20:06:56.342Z",
+                "enabled": true
+              },
+              "horizon": {
+                "reply": "https://clips.twitch.tv/AstuteCoweringTapirTakeNRG-JSvOciXrTOqPOX4v",
+                "updated_at": "2024-05-10T17:56:22.220Z",
+                "enabled": true
+              },
+              "hug": {
+                "reply": "$(sender) hugs $(touser) with lots of love hugg cutee LoveTime",
+                "updated_at": "2024-02-16T23:02:22.177Z",
+                "enabled": true
+              },
+              "huge": {
+                "reply": "Anlacki went huge ${count} times",
+                "updated_at": "2022-03-04T18:23:23.227Z",
+                "enabled": true
+              },
+              "hype": {
+                "reply": " vunlucKyHYPE   vunlucKyHYPE   vunlucKyHYPE   vunlucKyHYPE   vunlucKyHYPE   vunlucKyHYPE   vunlucKyHYPE   vunlucKyHYPE   vunlucKyHYPE   vunlucKyHYPE   vunlucKyHYPE   vunlucKyHYPE   vunlucKyHYPE   vunlucKyHYPE   vunlucKyHYPE   vunlucKyHYPE   vunlucKyHYPE   vunlucKyHYPE   vunlucKyHYPE   vunlucKyHYPE   vunlucKyHYPE   vunlucKyHYPE   vunlucKyHYPE   vunlucKyHYPE   vunlucKyHYPE   vunlucKyHYPE   vunlucKyHYPE  vunlucKyHYPE vunlucKyHYPE vunlucKyHYPE",
+                "updated_at": "2021-07-13T16:28:29.141Z",
+                "enabled": true
+              },
+              "instagram": {
+                "reply": "https://www.instagram.com/justxunlucky/",
+                "updated_at": "2022-07-16T20:58:29.621Z",
+                "enabled": true
+              },
+              "jail": {
+                "reply": "${user} was sent to horn knee jail peepoJail",
+                "updated_at": "2022-02-27T17:52:31.878Z",
+                "enabled": true
+              },
+              "jan": {
+                "reply": "Moneyindabank",
+                "updated_at": "2023-06-29T16:04:34.871Z",
+                "enabled": true
+              },
+              "jan2": {
+                "reply": "fornei",
+                "updated_at": "2023-06-29T16:05:10.981Z",
+                "enabled": true
+              },
+              "john": {
+                "reply": "/me Papa Hakis",
+                "updated_at": "2024-02-14T18:35:22.932Z",
+                "enabled": true
+              },
+              "kick": {
+                "reply": "I also sometimes stream on  https://kick.com/vunlucky",
+                "updated_at": "2024-02-07T12:35:17.213Z",
+                "enabled": true
+              },
+              "kills": {
+                "reply": "${customapi}",
+                "updated_at": "2022-08-14T21:57:06.185Z",
+                "enabled": true
+              },
+              "kind4": {
+                "reply": "https://clips.twitch.tv/HeartlessDrabPieKappa-EwjM8ihNqCA6i6im",
+                "updated_at": "2023-11-03T15:59:03.031Z",
+                "enabled": true
+              },
+              "knight": {
+                "reply": "https://clips.twitch.tv/RelievedTameTildeOptimizePrime-mXnL73NTOSuSSsJ_",
+                "updated_at": "2022-12-11T19:19:57.094Z",
+                "enabled": true
+              },
+              "knight2": {
+                "reply": "https://clips.twitch.tv/ObservantGleamingRutabagaBigBrother-bLmmztB4cMVPLK_H",
+                "updated_at": "2023-04-04T19:54:33.109Z",
+                "enabled": true
+              },
+              "language": {
+                "reply": "I understand german and english, but I'll only talk in english",
+                "updated_at": "2022-06-19T11:54:31.638Z",
+                "enabled": true
+              },
+              "lars": {
+                "reply": "the most special cookie in chat",
+                "updated_at": "2022-03-01T19:30:38.896Z",
+                "enabled": true
+              },
+              "latina": {
+                "reply": "https://clips.twitch.tv/PricklyAmazonianCattleFeelsBadMan-CEtUqZZ8BVJwD8vR",
+                "updated_at": "2022-10-27T11:21:40.757Z",
+                "enabled": true
+              },
+              "layout": {
+                "reply": "https://clips.twitch.tv/BovineComfortableWoodpeckerSmoocherZ-6rZwRvuOr_pU7X05",
+                "updated_at": "2023-11-08T13:17:12.605Z",
+                "enabled": true
+              },
+              "length": {
+                "reply": "CockInspection ${user} has $(customapi) inches of COCK . Congratulations peepoCute SALAMIhand",
+                "updated_at": "2022-05-26T11:27:06.464Z",
+                "enabled": true
+              },
+              "liquipedia": {
+                "reply": "You can find my liquipedia page here https://liquipedia.net/apexlegends/Unlucky",
+                "updated_at": "2024-06-06T13:36:37.960Z",
+                "enabled": true
+              },
+              "loba": {
+                "reply": "https://clips.twitch.tv/NiceSecretiveMouseYouDontSay-uNSkWl5LxNKfUt9m",
+                "updated_at": "2022-12-05T14:41:23.348Z",
+                "enabled": true
+              },
+              "love": {
+                "reply": " vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE   vunlucKyLOVE  vunlucKyLOVE vunlucKyLOVE",
+                "updated_at": "2021-07-13T16:30:51.461Z",
+                "enabled": true
+              },
+              "lurk": {
+                "reply": "/me $(user) is now lurking and will be missed",
+                "updated_at": "2020-11-15T19:33:54.389Z",
+                "enabled": true
+              },
+              "masters": {
+                "reply": "${customapi}",
+                "updated_at": "2022-08-12T15:04:49.908Z",
+                "enabled": true
+              },
+              "math": {
+                "reply": "https://clips.twitch.tv/PolishedWittyToadAMPTropPunch-wH6qORl77x4kNWhS",
+                "updated_at": "2023-02-26T22:18:01.238Z",
+                "enabled": true
+              },
+              "monitor": {
+                "reply": "Benq ZOWIE XL2566K 360Hz",
+                "updated_at": "2024-05-30T18:10:30.246Z",
+                "enabled": true
+              },
+              "nade": {
+                "reply": "https://clips.twitch.tv/ConfidentConsiderateWalletVoteNay-yP7aEDyGO1AEnkpI",
+                "updated_at": "2022-12-03T17:31:49.635Z",
+                "enabled": true
+              },
+              "nationality": {
+                "reply": "Austrian",
+                "updated_at": "2022-01-07T20:13:12.442Z",
+                "enabled": true
+              },
+              "nessy": {
+                "reply": "https://clips.twitch.tv/DelightfulShinyDogOneHand-zbJXf_Ggbe1pHPLl",
+                "updated_at": "2023-11-07T17:54:58.424Z",
+                "enabled": true
+              },
+              "nextrank": {
+                "reply": "${customapi}",
+                "updated_at": "2022-08-12T15:03:51.947Z",
+                "enabled": true
+              },
+              "nummer": {
+                "reply": "Your random number is ${random.number 1-10000}",
+                "updated_at": "2024-04-18T13:59:53.901Z",
+                "enabled": true
+              },
+              "of": {
+                "reply": "Unlucky's onlyfans https://tiny.cc/sexycutie18",
+                "updated_at": "2023-11-09T17:22:34.006Z",
+                "enabled": true
+              },
+              "outplai": {
+                "reply": "https://clips.twitch.tv/TrustworthyPlainHeronAliens-vqapFLum4dYIYZOJ",
+                "updated_at": "2022-10-26T09:16:05.457Z",
+                "enabled": true
+              },
+              "outplai1": {
+                "reply": "https://clips.twitch.tv/DelightfulFunnyDragonfruitHeyGuys-S4tRDubGxIaTHGDB",
+                "updated_at": "2023-10-30T17:59:53.928Z",
+                "enabled": true
+              },
+              "outplai2": {
+                "reply": "What are you trying to do Anlacki? Let me tell you you are doing that wrong NODDERS",
+                "updated_at": "2023-01-13T18:21:44.178Z",
+                "enabled": true
+              },
+              "paddles": {
+                "reply": "no paddles, I play claw",
+                "updated_at": "2022-03-09T18:06:33.144Z",
+                "enabled": true
+              },
+              "panda": {
+                "reply": "stripp",
+                "updated_at": "2024-03-01T15:36:50.554Z",
+                "enabled": true
+              },
+              "passion": {
+                "reply": "https://clips.twitch.tv/TawdryLitigiousStinkbugKeyboardCat-gY6gGpMlRzJuEjjZ",
+                "updated_at": "2022-12-06T15:21:59.410Z",
+                "enabled": true
+              },
+              "pc": {
+                "reply": "5600X RTX3070 240 Hz",
+                "updated_at": "2024-05-30T18:10:04.375Z",
+                "enabled": true
+              },
+              "playerstats": {
+                "reply": "${customapi}",
+                "updated_at": "2022-07-10T09:01:11.675Z",
+                "enabled": true
+              },
+              "positive": {
+                "reply": "Outplai said positive things only ${count} times on this channel, we all believe he can do better tho pepeL",
+                "updated_at": "2023-10-18T17:12:47.422Z",
+                "enabled": true
+              },
+              "pred": {
+                "reply": "${customapi}",
+                "updated_at": "2022-08-19T20:36:28.449Z",
+                "enabled": true
+              },
+              "proleague": {
+                "reply": "We are playing ALGS Pro League for Alliance with Hakis and Effect in group C. Our matchdays are June 2nd, 9th, 16th and 22nd as well as July 6th and 7th. !scores for matchday points. Matches start at 7 pm CEST. More info: https://battlefy.com/apex-legends-global-series-year-4/pro-league-split-2/europe-middle-east-and-africa",
+                "updated_at": "2024-05-30T16:16:12.906Z",
+                "enabled": true
+              },
+              "r5": {
+                "reply": "Unlucky is playing r5Reloaded, a community run custom mod for apex with focus on straight 1v1-fights. Join their discord to get started yourself https://r5reloaded.com/",
+                "updated_at": "2024-05-23T13:56:46.389Z",
+                "enabled": true
+              },
+              "raid": {
+                "reply": "Alarm DinkDowonk HI RAIDERS PLS CLICK LINK TO TRICK TWITCH INTO THINKING YOU ARE AN ORGANIC ANLACKI VIEWER twitch.tv/vunlucky DinkDowonk Alarm",
+                "updated_at": "2024-05-17T09:46:09.042Z",
+                "enabled": true
+              },
+              "rank": {
+                "reply": "${customapi}",
+                "updated_at": "2023-02-25T11:37:09.883Z",
+                "enabled": true
+              },
+              "ready": {
+                "reply": "https://clips.twitch.tv/FrozenStrongParrotDansGame-hvwWEmpCwX6eWgcG",
+                "updated_at": "2022-08-30T22:13:47.963Z",
+                "enabled": true
+              },
+              "recap": {
+                "reply": "${customapi}",
+                "updated_at": "2022-08-12T15:07:45.327Z",
+                "enabled": true
+              },
+              "res": {
+                "reply": "1680 x 1050",
+                "updated_at": "2024-05-30T16:28:48.294Z",
+                "enabled": true
+              },
+              "reticle": {
+                "reply": "+reticle_color \"224 255 255\"",
+                "updated_at": "2023-08-21T09:44:33.448Z",
+                "enabled": true
+              },
+              "rindi": {
+                "reply": "Gymgers",
+                "updated_at": "2023-06-22T16:12:36.837Z",
+                "enabled": true
+              },
+              "rindi1": {
+                "reply": "https://clips.twitch.tv/RelentlessTsundereZucchiniPRChase-bx_S916qt9A7jq6l",
+                "updated_at": "2022-10-27T22:28:04.777Z",
+                "enabled": true
+              },
+              "rindi2": {
+                "reply": "https://clips.twitch.tv/OutstandingOilySnakeDansGame-BaU_Y4kMZdRFxPJk",
+                "updated_at": "2023-06-22T16:00:48.356Z",
+                "enabled": true
+              },
+              "rindi3": {
+                "reply": "https://clips.twitch.tv/PeppyRelievedCarrotCurseLit-ZP5CQf5yneOgaE2d",
+                "updated_at": "2022-08-16T20:08:12.394Z",
+                "enabled": true
+              },
+              "rindi4": {
+                "reply": "My Bad",
+                "updated_at": "2024-05-21T18:08:33.559Z",
+                "enabled": true
+              },
+              "rindi5": {
+                "reply": "https://clips.twitch.tv/ObservantPlacidGnatPastaThat-swfbs1UkYtuly3Hk",
+                "updated_at": "2022-12-07T18:28:27.908Z",
+                "enabled": true
+              },
+              "rindi8": {
+                "reply": "https://clips.twitch.tv/SuavePrettiestRadishKappa-4u-R7OT9oQN_36z2",
+                "updated_at": "2023-06-26T19:27:07.229Z",
+                "enabled": true
+              },
+              "rindi9": {
+                "reply": "https://clips.twitch.tv/SnappyBeautifulChamoisPipeHype-rqXmZjzcudbTpriO",
+                "updated_at": "2023-06-26T19:20:25.994Z",
+                "enabled": true
+              },
+              "rindiandanlacki": {
+                "reply": "https://imgur.com/a/bCGTfdo",
+                "updated_at": "2022-11-11T18:19:24.479Z",
+                "enabled": true
+              },
+              "rp": {
+                "reply": "${customapi}",
+                "updated_at": "2024-02-16T00:30:22.876Z",
+                "enabled": true
+              },
+              "sabz": {
+                "reply": "Random Girl i kinda like <3 \nhttps://www.twitch.tv/sabz_bear/",
+                "updated_at": "2022-01-18T19:05:31.737Z",
+                "enabled": true
+              },
+              "schedule": {
+                "reply": "Anlacki is playing scrims on blue and green days as well as optional open block scrims. Full split 2 schedule: https://docs.google.com/spreadsheets/d/1yHGXbVcsmPf68zwuDhMYFD1yhu_AmTEtZLHe9tmO82k/edit?usp=sharing",
+                "updated_at": "2024-05-30T16:26:05.569Z",
+                "enabled": true
+              },
+              "score": {
+                "reply": "$(urlfetch) -- https://overstat.gg/_MaBb4",
+                "updated_at": "2024-06-06T16:01:42.566Z",
+                "enabled": true
+              },
+              "secretbang": {
+                "reply": "https://clips.twitch.tv/AdorableGiantJaguarFUNgineer-RCMyAJ2LfXC3nc5M",
+                "updated_at": "2024-05-17T18:35:32.464Z",
+                "enabled": true
+              },
+              "secretprowler": {
+                "reply": "https://clips.twitch.tv/FreezingComfortableGuanacoKappaRoss-bIOZiOw8w0yDW37C",
+                "updated_at": "2024-05-23T13:43:47.377Z",
+                "enabled": true
+              },
+              "sens": {
+                "reply": " 4-3 linear no deadzone, default per optics settings",
+                "updated_at": "2024-05-20T12:26:10.823Z",
+                "enabled": true
+              },
+              "settings": {
+                "reply": "everything lowest, streaming budget None, 1680x1050 resolution, 255 255 255 crosshair",
+                "updated_at": "2024-03-04T14:31:42.874Z",
+                "enabled": true
+              },
+              "shop": {
+                "reply": "https://shop.thealliance.gg/collections/jerseys",
+                "updated_at": "2024-05-29T12:47:13.235Z",
+                "enabled": true
+              },
+              "sleep": {
+                "reply": "https://clips.twitch.tv/TriangularRenownedCatFeelsBadMan-2lGj6nB2hbj1Fg-O",
+                "updated_at": "2022-10-12T17:13:22.189Z",
+                "enabled": true
+              },
+              "sniff": {
+                "reply": "https://clips.twitch.tv/PricklyPopularAlpacaPermaSmug-MDzULlMBKbSPY48y",
+                "updated_at": "2024-02-17T22:12:30.928Z",
+                "enabled": true
+              },
+              "snipe": {
+                "reply": " /timeout ${random.chatter} 1 I'm sorry, little one :(",
+                "updated_at": "2022-12-05T16:56:55.848Z",
+                "enabled": true
+              },
+              "socials": {
+                "reply": "Twitter: https://twitter.com/JustxUnlucky  TikTok: https://www.tiktok.com/@justxunlucky?is_from_webapp=1&sender_device=pc Instagram: https://www.instagram.com/justxunlucky/ Youtube: https://m.youtube.com/channel/UCqI1yDl5xjTBVGJzadoYGuw?view_as=subscriber  vunlucKyLOVE",
+                "updated_at": "2022-04-17T06:57:42.282Z",
+                "enabled": true
+              },
+              "specs": {
+                "reply": "5600X RTX3070 240 Hz Alienware AW2720HF",
+                "updated_at": "2023-03-16T12:11:34.283Z",
+                "enabled": true
+              },
+              "standingscreator": {
+                "reply": "https://elex.shinyapps.io/ApexLegends_standings_creator/",
+                "updated_at": "2022-11-19T15:20:35.376Z",
+                "enabled": true
+              },
+              "startsession": {
+                "reply": "${customapi}",
+                "updated_at": "2022-07-13T15:48:16.765Z",
+                "enabled": true
+              },
+              "stats": {
+                "reply": "$(customapi)",
+                "updated_at": "2024-05-29T16:51:09.020Z",
+                "enabled": true
+              },
+              "strats": {
+                "reply": "https://clips.twitch.tv/AmorphousBumblingLadiesPeteZaroll-wX7394g-Dwr8R8Wr",
+                "updated_at": "2023-01-13T18:34:07.280Z",
+                "enabled": true
+              },
+              "sublink": {
+                "reply": "https://www.twitch.tv/subs/vunlucky",
+                "updated_at": "2024-02-07T12:19:09.278Z",
+                "enabled": true
+              },
+              "subs": {
+                "reply": "We currently have ${channel.subs} Subs <3",
+                "updated_at": "2020-12-27T19:24:36.406Z",
+                "enabled": true
+              },
+              "superglide": {
+                "reply": "Anlaki has successfully superglided ${count} times catClap",
+                "updated_at": "2024-02-20T15:59:18.966Z",
+                "enabled": true
+              },
+              "team": {
+                "reply": "Playing for Alliance with Hakis and Effect catClap https://twitter.com/JustxUnlucky/status/1754525141617291292",
+                "updated_at": "2024-02-05T15:50:47.286Z",
+                "enabled": true
+              },
+              "tiktok": {
+                "reply": "Follow my new TikTok I upload three times per week peepoCute https://www.tiktok.com/@justxunlucky?is_from_webapp=v2&sender_device=mobile&sender_web_id=7087667812542612998&is_copy_url=0",
+                "updated_at": "2022-04-17T20:12:14.686Z",
+                "enabled": true
+              },
+              "time": {
+                "reply": "CET, currently ${time.CET}",
+                "updated_at": "2022-11-08T13:55:56.992Z",
+                "enabled": true
+              },
+              "tip": {
+                "reply": "https://streamelements.com/vunlucky/tip",
+                "updated_at": "2023-12-22T20:09:44.861Z",
+                "enabled": true
+              },
+              "top5": {
+                "reply": "${customapi}",
+                "updated_at": "2022-07-06T06:30:10.706Z",
+                "enabled": true
+              },
+              "tuck": {
+                "reply": "${user} is being tucked in bed by all of chat widepeepoBlanket",
+                "updated_at": "2022-11-13T18:11:01.525Z",
+                "enabled": true
+              },
+              "tug": {
+                "reply": "${user} is being tugged by all of chat GroupWankge",
+                "updated_at": "2022-11-13T18:10:29.584Z",
+                "enabled": true
+              },
+              "twitter": {
+                "reply": "https://twitter.com/JustxUnlucky",
+                "updated_at": "2021-07-08T20:22:31.340Z",
+                "enabled": true
+              },
+              "tyler": {
+                "reply": "Romanian tapstrafer",
+                "updated_at": "2023-01-15T17:46:38.742Z",
+                "enabled": true
+              },
+              "vanish": {
+                "reply": " /timeout ${sender.name} 1",
+                "updated_at": "2022-07-22T13:55:54.632Z",
+                "enabled": true
+              },
+              "watchtime": {
+                "reply": "${user} has watched Anlacki Stream for ${user.time_online} and is rank ${user.time_online_rank} on the watchtime leaderboard peepoHappy",
+                "updated_at": "2024-05-13T08:53:02.595Z",
+                "enabled": true
+              },
+              "weight": {
+                "reply": "60 kg",
+                "updated_at": "2022-10-26T08:55:24.497Z",
+                "enabled": true
+              },
+              "wife": {
+                "reply": "https://clips.twitch.tv/DreamyPlacidHummingbirdTooSpicy-gPiR-UTHe7VFyxR2",
+                "updated_at": "2023-08-16T17:50:03.741Z",
+                "enabled": true
+              },
+              "yt": {
+                "reply": "https://www.youtube.com/channel/UCfil2R7VCIEs7oRBazufbRQ",
+                "updated_at": "2024-02-07T12:11:16.674Z",
+                "enabled": true
+              },
+              "zone": {
+                "reply": "https://clips.twitch.tv/FrigidScaryWaffleResidentSleeper-avTyDmqn-AXYfezy",
+                "updated_at": "2023-04-05T09:47:50.273Z",
+                "enabled": true
+              }
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://b-gamers.net/apex-unlucky/",
+          "type": "bestgamers",
+          "data": {
+            "page_date": "2026-10-30",
+            "text_sha256": "25df4fab115c9a293c7710e46ca5db386733d7d40484374aaef720304a28ff29",
+            "keyword_lines": []
+          },
+          "status": "ok"
+        }
+      ],
+      "why": "rotation"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "player": "Zaine",
+    "command": "!hyperstrike",
+    "date": "2026-10-21",
+    "url": "https://nightbot.tv/t/zaine/commands",
+    "status": "open"
+  },
+  {
+    "player": "Panic",
+    "command": "!tarantula",
+    "date": "2026-11-24",
+    "url": "https://nightbot.tv/t/panicapex/commands",
+    "status": "open"
+  },
+  {
+    "player": "Xynew",
+    "command": "!hyperstrike",
+    "date": "2026-10-22",
+    "url": "https://nightbot.tv/t/xynew/commands",
+    "status": "open"
+  },
+  {
+    "player": "LOTR31",
+    "command": "!settings",
+    "date": "2026-10-05",
+    "url": "https://nightbot.tv/t/thelotr31/commands",
+    "status": "open"
+  },
+  {
+    "player": "Shooby",
+    "command": "!gamesir",
+    "date": "2026-10-21",
+    "url": "https://streamelements.com/shoobytooby/commands",
+    "status": "open"
+  },
+  {
+    "player": "kazakh",
+    "command": "page",
+    "date": "2026-10-30",
+    "url": "https://b-gamers.net/apex-kazakh/",
+    "status": "open"
+  },
+  {
+    "player": "StayNaughty",
+    "command": "page",
+    "date": "2026-10-29",
+    "url": "https://b-gamers.net/apex-staynaughty/",
+    "status": "open"
+  }
+]
