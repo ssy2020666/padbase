@@ -1,0 +1,41 @@
+name: PADBASE daily collect
+# 02:00 UTC = 10:00 Asia/Shanghai. GitHub cron can drift a few minutes.
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: padbase-daily
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate data before collecting
+        run: python3 collector/validate.py
+      - name: Collect today's targets (leads + rotation + watch)
+        run: python3 collector/collect.py --advance
+      - name: Validate after collecting
+        run: python3 collector/validate.py
+      - name: Rebuild site
+        run: python3 collector/build_site.py
+      - name: Commit data, history and site
+        run: |
+          git config user.name "padbase-bot"
+          git config user.email "padbase-bot@users.noreply.github.com"
+          git add data site
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "data: daily collect $(TZ=Asia/Shanghai date +%F)"
+            git push
+          fi
