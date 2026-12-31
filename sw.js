@@ -1,8 +1,8 @@
 // This cache belongs to this site only. External sources and user files are never cached.
 const root=self.registration.scope
 const prefix='padbase-'+root+'-'
-const version=prefix+'f6f2278bd0cf92'
-const files=["ds4-d8b6b1d479c8bf.bin","views-641f435f1ece79.json","viewer-70228395b06f5b.js","index.html","players.html"]
+const version=prefix+'0ba1edd18be5be'
+const files=["ds4-e10e99058c60eb.bin","views-0fae9418cb99a4.json","viewer-0580a199861542.js","index.html","players.html"]
 const paths=new Set(files.map(f=>new URL(f,root).href))
 self.addEventListener('install',event=>{
   event.waitUntil((async()=>{
