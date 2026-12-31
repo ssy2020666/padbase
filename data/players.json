@@ -66,13 +66,19 @@
           "value": "GameSir Tarantula 8K",
           "date": "2026-11-28",
           "source": "seed-snapshot"
+        },
+        "alc": {
+          "value": "关",
+          "date": "2026-11-27",
+          "source": "https://apexlegends-leaksnews.com/92rcw2f/"
         }
       },
       "summary_recorded": true,
       "sources": [
         "https://nightbot.tv/t/effect/commands",
         "https://streamelements.com/effect/commands",
-        "https://b-gamers.net/apex-effect/"
+        "https://b-gamers.net/apex-effect/",
+        "https://apexlegends-leaksnews.com/92rcw2f/"
       ]
     },
     {
@@ -365,9 +371,9 @@
           "source": "seed-snapshot"
         },
         "controller": {
-          "value": "Void Gaming FireBird A*",
-          "date": "2026-11-11",
-          "source": "seed-snapshot"
+          "value": "Void Gaming FireBird Sense A*",
+          "date": "2026-12-30",
+          "source": "https://nightbot.tv/t/kaishihaa/commands"
         }
       },
       "summary_recorded": true,
@@ -528,8 +534,29 @@
       "id": "mysi",
       "name": "Mysi",
       "region": "欧洲、中东及非洲",
-      "fields": {},
-      "summary_recorded": false,
+      "fields": {
+        "hipfire": {
+          "value": "4",
+          "date": "2026-12-30",
+          "source": "https://streamelements.com/vmysi/commands"
+        },
+        "ads": {
+          "value": "3",
+          "date": "2026-12-30",
+          "source": "https://streamelements.com/vmysi/commands"
+        },
+        "curve": {
+          "value": "线性",
+          "date": "2026-12-30",
+          "source": "https://streamelements.com/vmysi/commands"
+        },
+        "deadzone": {
+          "value": "无",
+          "date": "2026-12-30",
+          "source": "https://streamelements.com/vmysi/commands"
+        }
+      },
+      "summary_recorded": true,
       "sources": [
         "https://nightbot.tv/t/vmysi/commands",
         "https://streamelements.com/vmysi/commands"
@@ -653,18 +680,18 @@
       "fields": {
         "hipfire": {
           "value": "4",
-          "date": "2026-12-17",
-          "source": "seed-snapshot"
+          "date": "2026-12-31",
+          "source": "https://github.com/ssy2020666/padbase/blob/main/reports/2026-12-31-settings.md"
         },
         "ads": {
-          "value": "存在冲突",
-          "date": "2026-12-17",
-          "source": "seed-snapshot"
+          "value": "3",
+          "date": "2026-12-31",
+          "source": "https://github.com/ssy2020666/padbase/blob/main/reports/2026-12-31-settings.md"
         },
         "curve": {
           "value": "线性",
-          "date": "2026-12-17",
-          "source": "seed-snapshot"
+          "date": "2026-12-31",
+          "source": "https://github.com/ssy2020666/padbase/blob/main/reports/2026-12-31-settings.md"
         },
         "deadzone": {
           "value": "无",
@@ -673,13 +700,13 @@
         },
         "alc": {
           "value": "关",
-          "date": "2026-08-05",
-          "source": "seed-snapshot"
+          "date": "2026-11-28",
+          "source": "https://apexlegends-leaksnews.com/y5p6t81/"
         },
         "resolution": {
-          "value": "1920x1440",
-          "date": "2026-12-17",
-          "source": "seed-snapshot"
+          "value": "1656x1080",
+          "date": "2026-12-31",
+          "source": "https://github.com/ssy2020666/padbase/blob/main/reports/2026-12-31-settings.md"
         },
         "fov": {
           "value": "120",
@@ -701,7 +728,9 @@
       "sources": [
         "https://nightbot.tv/t/panicapex/commands",
         "https://streamelements.com/panicapex/commands",
-        "https://b-gamers.net/apex-panic/"
+        "https://b-gamers.net/apex-panic/",
+        "https://github.com/ssy2020666/padbase/blob/main/reports/2026-12-31-settings.md",
+        "https://apexlegends-leaksnews.com/y5p6t81/"
       ]
     },
     {
@@ -1809,13 +1838,19 @@
           "value": "Void Gaming FireBird A Sense",
           "date": "2026-12-29",
           "source": "seed-snapshot"
+        },
+        "polling_rate": {
+          "value": "8000",
+          "date": "2026-12-30",
+          "source": "https://www.twitch.tv/nip_cole/clip/LaconicSincereHornetLitty-Jx3pwT6uBvPMxn_A"
         }
       },
       "summary_recorded": true,
       "sources": [
         "https://nightbot.tv/t/nip_cole/commands",
         "https://streamelements.com/nip_cole/commands",
-        "https://www.twitch.tv/NIP_Cole/clip/BloodyAcceptableChamoisVoteYea-yWKtRdb4beSXUTZ6"
+        "https://www.twitch.tv/NIP_Cole/clip/BloodyAcceptableChamoisVoteYea-yWKtRdb4beSXUTZ6",
+        "https://www.twitch.tv/nip_cole/clip/LaconicSincereHornetLitty-Jx3pwT6uBvPMxn_A"
       ]
     },
     {
@@ -1948,14 +1983,9 @@
           "source": "seed-snapshot"
         },
         "controller": {
-          "value": "HyperStrike",
-          "date": "2026-12-26",
-          "source": "seed-snapshot"
-        },
-        "polling_rate": {
-          "value": "8000",
-          "date": "2026-12-26",
-          "source": "seed-snapshot"
+          "value": "FireBird 8K",
+          "date": "2026-12-30",
+          "source": "https://streamelements.com/fuhhnq/commands"
         }
       },
       "summary_recorded": true,
@@ -2035,6 +2065,21 @@
           "value": "Battle Beaver Customs PS4",
           "date": "2026-06-10",
           "source": "seed-snapshot"
+        },
+        "resolution": {
+          "value": "1920x1440",
+          "date": "2026-10-29",
+          "source": "https://b-gamers.net/apex-staynaughty/"
+        },
+        "fov": {
+          "value": "108",
+          "date": "2026-10-29",
+          "source": "https://b-gamers.net/apex-staynaughty/"
+        },
+        "monitor": {
+          "value": "Sony INZONE M10S",
+          "date": "2026-10-29",
+          "source": "https://b-gamers.net/apex-staynaughty/"
         }
       },
       "summary_recorded": true,

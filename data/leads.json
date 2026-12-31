@@ -11,7 +11,9 @@
     "command": "!tarantula",
     "date": "2026-11-24",
     "url": "https://nightbot.tv/t/panicapex/commands",
-    "status": "open"
+    "status": "reviewed",
+    "reviewed": "2026-12-31",
+    "review": "reports/2026-12-31-settings.md"
   },
   {
     "player": "Xynew",
@@ -46,6 +48,8 @@
     "command": "page",
     "date": "2026-10-29",
     "url": "https://b-gamers.net/apex-staynaughty/",
-    "status": "open"
+    "status": "reviewed",
+    "reviewed": "2026-12-31",
+    "review": "reports/2026-12-31-settings.md"
   }
 ]
