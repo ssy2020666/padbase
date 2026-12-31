@@ -1,7 +1,7 @@
 {
-  "next_index": 6,
+  "next_index": 11,
   "rotation_size": 5,
-  "last_run": "2026-12-30",
+  "last_run": "2026-12-31",
   "unresolved": [
     "Zaine !responsecurve=Classic 与快照曲线线性冲突",
     "Panic !sens 4-3 与 !sensitivity 5-4 冲突; res/resolution 冲突; monitor M10S vs M10S II; Tarantula Pro vs 8K 表述",
@@ -11,5 +11,12 @@
     "Effect controller/FOV/monitor 与快照冲突, 指令无日期待复核"
   ],
   "snapshot_date": "2026-12-30",
-  "watch": []
+  "watch": [
+    "kazakh",
+    "lotr31",
+    "panic",
+    "staynaughty",
+    "xynew",
+    "zaine"
+  ]
 }
