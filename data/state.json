@@ -1,7 +1,7 @@
 {
-  "next_index": 11,
+  "next_index": 16,
   "rotation_size": 5,
-  "last_run": "2026-12-31",
+  "last_run": "2027-01-01",
   "unresolved": [
     "Zaine !responsecurve=Classic 与快照曲线线性冲突",
     "Panic !sens 4-3 与 !sensitivity 5-4 冲突; res/resolution 冲突; monitor M10S vs M10S II; Tarantula Pro vs 8K 表述",
