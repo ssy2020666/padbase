@@ -1,0 +1,742 @@
+{
+  "date": "2027-01-02",
+  "collected_at_utc": "2027-01-02T08:45:18.860203+00:00",
+  "rotation_window": [
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "players": [
+    {
+      "index": 4,
+      "id": "zaine",
+      "name": "Zaine",
+      "sources": [
+        {
+          "url": "https://nightbot.tv/t/zaine/commands",
+          "type": "nightbot",
+          "data": {
+            "channel_id": "5c1c2479ba350a08ab0b3e3c",
+            "display_name": "Zaine",
+            "commands": {
+              "videosettings": {
+                "reply": "All Low Video Settings",
+                "updated_at": "2025-05-14T08:16:13.103Z",
+                "enabled": true
+              },
+              "responsecurve": {
+                "reply": "Classic",
+                "updated_at": "2025-05-14T08:15:34.034Z",
+                "enabled": true
+              },
+              "!videosettings": {
+                "reply": "https://www.twitch.tv/zaine/clip/PowerfulPatientDeerOMGScoots-pTcoacGq2fmKn94W",
+                "updated_at": "2026-09-01T18:28:17.903Z",
+                "enabled": true
+              },
+              "!videoconfig": {
+                "reply": "-novid +fps_max 239 -dev -notimeout -w 1728 -h 1080",
+                "updated_at": "2026-04-10T13:57:12.164Z",
+                "enabled": true
+              },
+              "!sense": {
+                "reply": "none, try !sens",
+                "updated_at": "2022-12-30T18:49:42.494Z",
+                "enabled": true
+              },
+              "!sens": {
+                "reply": "4-3 Linear no DZ... [count] gooners have asked",
+                "updated_at": "2026-06-13T20:57:44.526Z",
+                "enabled": true
+              },
+              "!roller": {
+                "reply": "People have asked this: [count] times... Void Firebird or Hyperstrike",
+                "updated_at": "2026-07-24T17:58:26.213Z",
+                "enabled": true
+              },
+              "!res": {
+                "reply": "1920x1440",
+                "updated_at": "2026-12-27T10:36:21.438Z",
+                "enabled": true
+              },
+              "!peroptics": {
+                "reply": "No current Per Optic Settings",
+                "updated_at": "2026-10-17T23:24:51.669Z",
+                "enabled": true
+              },
+              "!monitorsettings": {
+                "reply": "DyAc 3 Premium -> FPS 1",
+                "updated_at": "2026-12-03T14:50:49.369Z",
+                "enabled": true
+              },
+              "!monitor": {
+                "reply": "Sony INZONE M10s II",
+                "updated_at": "2026-12-08T19:37:30.956Z",
+                "enabled": true
+              },
+              "!layout": {
+                "reply": "Default",
+                "updated_at": "2026-11-30T14:43:01.730Z",
+                "enabled": true
+              },
+              "!hyperstrike": {
+                "reply": "https://www.twitch.tv/zaine/clip/DullAlertYogurtPanicBasket-NbR6Spuc_nQ9w-9H",
+                "updated_at": "2026-10-21T18:45:02.718Z",
+                "enabled": true
+              },
+              "!grip": {
+                "reply": "Double Claw",
+                "updated_at": "2026-07-24T17:57:44.926Z",
+                "enabled": true
+              },
+              "!fov": {
+                "reply": "120",
+                "updated_at": "2026-11-18T16:52:06.239Z",
+                "enabled": true
+              },
+              "!firebird": {
+                "reply": "QUGUA36D",
+                "updated_at": "2026-09-21T15:53:36.041Z",
+                "enabled": true
+              },
+              "!controller": {
+                "reply": "People have asked [count] times... Heliumstrike II",
+                "updated_at": "2026-12-27T19:10:16.007Z",
+                "enabled": true
+              },
+              "!claw": {
+                "reply": "Double claw grip",
+                "updated_at": "2025-05-24T23:33:44.911Z",
+                "enabled": true
+              },
+              "!binds": {
+                "reply": "Default",
+                "updated_at": "2025-05-21T00:20:05.162Z",
+                "enabled": true
+              }
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://streamelements.com/zaine/commands",
+          "type": "streamelements",
+          "data": {
+            "channel_id": "5f37d4edeac374d1507c553d",
+            "display_name": "Zaine",
+            "commands": {}
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://b-gamers.net/apex-zaine/",
+          "type": "bestgamers",
+          "data": {
+            "page_date": "2026-12-04",
+            "text_sha256": "77e7649256ebf2a3b6992ab2e236356025abae32ac655716003cafd1114ce090",
+            "keyword_lines": []
+          },
+          "status": "ok"
+        }
+      ],
+      "why": "lead:!hyperstrike"
+    },
+    {
+      "index": 28,
+      "id": "xynew",
+      "name": "Xynew",
+      "sources": [
+        {
+          "url": "https://nightbot.tv/t/xynew/commands",
+          "type": "nightbot",
+          "data": {
+            "channel_id": "61357e92c4961a217c4e7a9b",
+            "display_name": "Xynew",
+            "commands": {
+              "!settings": {
+                "reply": "Updated settings 11/15/2026 https://www.twitch.tv/xynew/clip/AlertRepleteShingleStrawBeary-OSZYwrjMoB1EJpQW",
+                "updated_at": "2026-11-15T08:01:51.416Z",
+                "enabled": true
+              },
+              "!sens": {
+                "reply": "4-3 linear, no deadzone",
+                "updated_at": "2026-11-07T05:37:23.536Z",
+                "enabled": true
+              },
+              "!resolution": {
+                "reply": "1680",
+                "updated_at": "2023-11-21T08:40:52.943Z",
+                "enabled": true
+              },
+              "!res": {
+                "reply": "1920 1440",
+                "updated_at": "2026-11-05T03:34:13.902Z",
+                "enabled": true
+              },
+              "!paddles": {
+                "reply": "I don't use paddles",
+                "updated_at": "2023-05-19T04:06:51.446Z",
+                "enabled": true
+              },
+              "!monitor": {
+                "reply": "27\" OLED Sony INZONE M10s",
+                "updated_at": "2026-11-23T23:37:59.685Z",
+                "enabled": true
+              },
+              "!hyperstrike": {
+                "reply": "settings in discord https://discord.com/invite/G5dJ5ygub5",
+                "updated_at": "2026-10-22T02:04:07.031Z",
+                "enabled": true
+              },
+              "!gamesir": {
+                "reply": "https://www.twitch.tv/xynew/clip/JollyKnottySashimiCorgiDerp-ega6XYdMvCgkYkYX",
+                "updated_at": "2026-11-13T00:02:34.835Z",
+                "enabled": true
+              },
+              "!fov": {
+                "reply": "108",
+                "updated_at": "2026-11-15T07:59:32.554Z",
+                "enabled": true
+              },
+              "!deadzone": {
+                "reply": "None",
+                "updated_at": "2023-05-19T03:46:28.960Z",
+                "enabled": true
+              },
+              "!controller": {
+                "reply": "GameSir Tarantula !gamesir for settings",
+                "updated_at": "2026-11-13T00:03:01.794Z",
+                "enabled": true
+              },
+              "!claw": {
+                "reply": "Xynew doesnt play claw and only has 1 back button binded to interact.",
+                "updated_at": "2026-11-22T13:15:27.862Z",
+                "enabled": true
+              },
+              "!binds": {
+                "reply": "UPDATED SETTINGS https://www.twitch.tv/xynew/clip/SplendidShyRadishLeeroyJenkins-Mnx1tYaHDE77OB3r",
+                "updated_at": "2024-09-18T22:04:00.581Z",
+                "enabled": true
+              }
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://streamelements.com/xynew/commands",
+          "type": "streamelements",
+          "data": {
+            "channel_id": "6135aed12289e9c3b752acb4",
+            "display_name": "Xynew",
+            "commands": {}
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://b-gamers.net/apex-xynew/",
+          "type": "bestgamers",
+          "data": {
+            "page_date": "2026-12-09",
+            "text_sha256": "f481b0b18516d0a7c848b0d8c34ae9dbc5336d2070ead7ba34d0ad9a89bdbb22",
+            "keyword_lines": []
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://www.twitch.tv/xynew/clip/AlertRepleteShingleStrawBeary-OSZYwrjMoB1EJpQW",
+          "type": "manual",
+          "status": "pending"
+        },
+        {
+          "url": "https://www.twitch.tv/xynew/clip/JollyKnottySashimiCorgiDerp-ega6XYdMvCgkYkYX",
+          "type": "manual",
+          "status": "pending"
+        },
+        {
+          "url": "https://prosettings.net/players/xynew/",
+          "type": "manual",
+          "status": "pending"
+        }
+      ],
+      "why": "lead:!hyperstrike"
+    },
+    {
+      "index": 32,
+      "id": "lotr31",
+      "name": "LOTR31",
+      "sources": [
+        {
+          "url": "https://nightbot.tv/t/thelotr31/commands",
+          "type": "nightbot",
+          "data": {
+            "channel_id": "64705c610a88bd74489cf7a7",
+            "display_name": "TheLOTR31",
+            "commands": {
+              "sens": {
+                "reply": "LOTR is playing on a custom sens: https://clips.twitch.tv/ExcitedFastKimchiOMGScoots-LqLJ0TJMsx1Wvb0Z",
+                "updated_at": "2026-12-11T22:23:31.330Z",
+                "enabled": true
+              },
+              "!settings": {
+                "reply": "https://www.twitch.tv/thelotr31/clip/UgliestHorribleGorillaSMOrc-3-TsQDy-5-H4oaF2",
+                "updated_at": "2026-10-05T20:43:39.373Z",
+                "enabled": true
+              },
+              "!sens": {
+                "reply": "4-3 linear no deadzone",
+                "updated_at": "2025-05-15T23:02:19.045Z",
+                "enabled": true
+              },
+              "!roller": {
+                "reply": "Void Genesis voidgaming.jp",
+                "updated_at": "2026-07-20T03:05:30.219Z",
+                "enabled": true
+              },
+              "!res": {
+                "reply": "2131x1332 (upscaled from 1650x1080)",
+                "updated_at": "2026-08-05T20:31:08.062Z",
+                "enabled": true
+              },
+              "!monitor": {
+                "reply": "Sony InZone M10S",
+                "updated_at": "2025-12-17T17:06:57.893Z",
+                "enabled": true
+              },
+              "!grip": {
+                "reply": "standard grip",
+                "updated_at": "2026-10-05T20:41:59.399Z",
+                "enabled": true
+              },
+              "!fov": {
+                "reply": "120",
+                "updated_at": "2026-04-17T21:58:54.643Z",
+                "enabled": true
+              },
+              "!controller": {
+                "reply": "Void Genesis voidgaming.jp",
+                "updated_at": "2026-07-20T03:05:11.919Z",
+                "enabled": true
+              },
+              "!binds": {
+                "reply": "https://www.twitch.tv/thelotr31/clip/PricklyFaintEyeballUnSane-4LoOBmAbDgHbgpB2",
+                "updated_at": "2026-12-10T22:12:34.374Z",
+                "enabled": true
+              },
+              "!alcs": {
+                "reply": "all default",
+                "updated_at": "2026-12-08T23:43:10.752Z",
+                "enabled": true
+              }
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://b-gamers.net/apex-lotr31/",
+          "type": "bestgamers",
+          "data": {
+            "page_date": "2026-12-30",
+            "text_sha256": "ca0b000f29bab7b3bac06a0c7b007fb9a936d44c1b9411488526bec8e21e6310",
+            "keyword_lines": []
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://clips.twitch.tv/ExcitedFastKimchiOMGScoots-LqLJ0TJMsx1Wvb0Z",
+          "type": "manual",
+          "status": "pending"
+        },
+        {
+          "url": "https://www.twitch.tv/thelotr31/clip/PricklyFaintEyeballUnSane-4LoOBmAbDgHbgpB2",
+          "type": "manual",
+          "status": "pending"
+        }
+      ],
+      "why": "lead:!settings"
+    },
+    {
+      "index": 38,
+      "id": "shooby",
+      "name": "Shooby",
+      "sources": [
+        {
+          "url": "https://nightbot.tv/t/shoobytooby/commands",
+          "type": "nightbot",
+          "data": {
+            "channel_id": "618b747e108ca2316c2f15d6",
+            "display_name": "Shoobytooby",
+            "commands": {
+              "!settings": {
+                "reply": "4 - 3 linear - https://youtu.be/zeYt0hfizgs",
+                "updated_at": "2026-10-09T23:57:45.348Z",
+                "enabled": true
+              },
+              "!sens": {
+                "reply": "Back on 4-3 Linear no deadzone https://youtu.be/zeYt0hfizgs",
+                "updated_at": "2026-10-09T23:56:45.321Z",
+                "enabled": true
+              },
+              "!monitor": {
+                "reply": "480 HZ 27 inch sony INZONE monitor; 0.3 MS response time > https://electronics.sony.com/audio/gaming-audio/all-inzone-headsets/p/sdm27q10sb",
+                "updated_at": "2025-02-11T23:13:39.918Z",
+                "enabled": true
+              },
+              "!fov": {
+                "reply": "120 Field of vision",
+                "updated_at": "2025-12-20T05:39:26.342Z",
+                "enabled": true
+              },
+              "!controller": {
+                "reply": "Current: GameSir Tarantula https://youtu.be/zeYt0hfizgs",
+                "updated_at": "2026-10-09T23:57:52.362Z",
+                "enabled": true
+              },
+              "!binds": {
+                "reply": "Left paddle - Jump // Right paddle - crouch // Extra right bumper - weapon swap",
+                "updated_at": "2026-02-08T22:59:12.936Z",
+                "enabled": true
+              }
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://streamelements.com/shoobytooby/commands",
+          "type": "streamelements",
+          "data": {
+            "channel_id": "618b78e01553296151eef5bc",
+            "display_name": "Shoobytooby",
+            "commands": {
+              "gamesir": {
+                "reply": "https://www.youtube.com/watch?v=zeYt0hfizgs&t=30s",
+                "updated_at": "2026-10-21T01:12:09.978Z",
+                "enabled": true
+              },
+              "res": {
+                "reply": "1920x1200",
+                "updated_at": "2026-09-27T22:48:22.751Z",
+                "enabled": true
+              }
+            }
+          },
+          "status": "ok"
+        }
+      ],
+      "why": "lead:!gamesir"
+    },
+    {
+      "index": 12,
+      "id": "kazakh",
+      "name": "kazakh",
+      "sources": [
+        {
+          "url": "https://nightbot.tv/t/kazakh/commands",
+          "type": "nightbot",
+          "data": {
+            "channel_id": "5ed69d7e294286280459357f",
+            "display_name": "Kazakh",
+            "commands": {
+              "!настройки": {
+                "reply": "[query]",
+                "updated_at": "2026-02-05T23:45:03.687Z",
+                "enabled": true
+              },
+              "!settings": {
+                "reply": "[user] https://clips.twitch.tv/WanderingDeterminedFinchHassaanChop-OR9PU6DgVXokCjqi",
+                "updated_at": "2024-03-15T06:57:54.849Z",
+                "enabled": true
+              },
+              "!sens": {
+                "reply": "[user] apex sens: 0.9, ads: 1, dpi: 1600 (same as 1.8 800 dpi), windows: 4/11 | 4-3 linear, no dz | used [count] times",
+                "updated_at": "2026-12-12T15:29:16.408Z",
+                "enabled": true
+              },
+              "!res": {
+                "reply": "2304x1440 (16:10)",
+                "updated_at": "2026-11-04T10:26:42.211Z",
+                "enabled": true
+              },
+              "!monitor": {
+                "reply": "sony m10s & msi mag251rx",
+                "updated_at": "2024-12-30T15:33:15.052Z",
+                "enabled": true
+              },
+              "!fov": {
+                "reply": "120 (+cl_fovscale 1.7)",
+                "updated_at": "2026-07-19T11:00:52.764Z",
+                "enabled": true
+              },
+              "!controller": {
+                "reply": "[user] void firebird / g7 8k pro, раскладка button puncher, хват claw, 4-3 linear, no deadzone, back left - crouch, back right - jump 1. https://clips.twitch.tv/IronicHardPigeonSquadGoals-yjK3DAK2e9cniII9 2. https://www.twitch.tv/kazakh/clip/SparklyTolerantScorpionCoolStoryBob-eYAs4IMeonUuDgbm",
+                "updated_at": "2026-12-01T17:07:08.845Z",
+                "enabled": true
+              },
+              "!config": {
+                "reply": "https://t.me/kazvkh/852 <-- в комментариях к посту",
+                "updated_at": "2026-02-25T13:01:40.961Z",
+                "enabled": true
+              }
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://b-gamers.net/apex-kazakh/",
+          "type": "bestgamers",
+          "data": {
+            "page_date": "2026-10-30",
+            "text_sha256": "db1d8c695b6964a7018866263e69b7781d059de08aa6111c5e806eee092eabdd",
+            "keyword_lines": [
+              "TRUTHEAR レビューを見る Amazonで検索 楽天で検索 kazakh選手の感度・設定 感度設定 ゲーム内感度 0.7 エイム時感度 1.0 マウス加速 オフ マウス反転 オフ 感度履歴 マウス設定 DPI 1600 eDPI 1120 ポーリングレート – Windows感度 4 / 11 ポーリングレートについて 現在、複数の記事にてポーリングレートが「1000hz」「500hz」等、以前のマウスの設定を引き継いでる数値の場合があります。",
+              "eDPIはDPIにそのゲーム内感度を掛けた数値で、その設定が高ければ「ハイセンシ」低ければ「ローセンシ」となります。",
+              "いくら感度が高くてもマウス自体のDPIが低ければハイセンシにはなりません。",
+              "APEXプロのeDPIの平均値が1200付近なので、迷った時は「1200÷自分のマウスのDPI」の辺りからゲーム内感度を探っていくといいかもしれません。"
+            ]
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://clips.twitch.tv/IronicHardPigeonSquadGoals-yjK3DAK2e9cniII9",
+          "type": "manual",
+          "status": "pending"
+        },
+        {
+          "url": "https://www.twitch.tv/kazakh/clip/SparklyTolerantScorpionCoolStoryBob-eYAs4IMeonUuDgbm",
+          "type": "manual",
+          "status": "pending"
+        }
+      ],
+      "why": "lead:page"
+    },
+    {
+      "index": 16,
+      "id": "guts",
+      "name": "Guts",
+      "sources": [],
+      "why": "rotation"
+    },
+    {
+      "index": 17,
+      "id": "kyner",
+      "name": "Kyner",
+      "sources": [
+        {
+          "url": "https://streamelements.com/kyner__/commands",
+          "type": "streamelements",
+          "data": {
+            "channel_id": "660f0d3faf8507884d9d154a",
+            "display_name": "Kyner__",
+            "commands": {}
+          },
+          "status": "ok"
+        }
+      ],
+      "why": "rotation"
+    },
+    {
+      "index": 18,
+      "id": "mysi",
+      "name": "Mysi",
+      "sources": [
+        {
+          "url": "https://nightbot.tv/t/vmysi/commands",
+          "type": "nightbot",
+          "data": {
+            "channel_id": "6a95cc2f8b014327dfe0c7fb",
+            "display_name": "vMysi",
+            "commands": {}
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://streamelements.com/vmysi/commands",
+          "type": "streamelements",
+          "data": {
+            "channel_id": "654e5c06b2b8a137974cb44f",
+            "display_name": "vMysi",
+            "commands": {
+              "sens": {
+                "reply": "4-3 linear no dz!!!",
+                "updated_at": "2026-12-30T17:40:32.061Z",
+                "enabled": true
+              }
+            }
+          },
+          "status": "ok"
+        }
+      ],
+      "why": "rotation"
+    },
+    {
+      "index": 19,
+      "id": "nono",
+      "name": "Nono",
+      "sources": [],
+      "why": "rotation"
+    },
+    {
+      "index": 20,
+      "id": "koyful",
+      "name": "Koyful",
+      "sources": [
+        {
+          "url": "https://nightbot.tv/t/koyful/commands",
+          "type": "nightbot",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://streamelements.com/koyful/commands",
+          "type": "streamelements",
+          "data": {
+            "channel_id": "62d1c0c02efcb629927cf4af",
+            "display_name": "Koyful",
+            "commands": {
+              "alcs": {
+                "reply": "none",
+                "updated_at": "2023-06-12T08:35:06.568Z",
+                "enabled": true
+              },
+              "binds": {
+                "reply": "https://gyazo.com/291442a7b63386206dddc44fa6c76c01",
+                "updated_at": "2023-06-06T01:43:04.068Z",
+                "enabled": true
+              },
+              "claw": {
+                "reply": "yes I claw",
+                "updated_at": "2023-06-06T01:19:57.684Z",
+                "enabled": true
+              },
+              "controller": {
+                "reply": "Battle Beaver PS4 Controller (Stock)",
+                "updated_at": "2026-03-14T06:14:19.512Z",
+                "enabled": true
+              },
+              "fov": {
+                "reply": "116 +cl_fovscale 1.66",
+                "updated_at": "2026-03-11T04:37:57.937Z",
+                "enabled": true
+              },
+              "monitor": {
+                "reply": "Sony m10s 27\"in 480 hz oled",
+                "updated_at": "2026-03-11T04:34:17.355Z",
+                "enabled": true
+              },
+              "peroptic": {
+                "reply": "no per optics",
+                "updated_at": "2023-08-13T05:23:58.301Z",
+                "enabled": true
+              },
+              "peroptics": {
+                "reply": "no per optics",
+                "updated_at": "2023-08-13T05:23:32.180Z",
+                "enabled": true
+              },
+              "res": {
+                "reply": "1920x1440",
+                "updated_at": "2026-03-11T04:33:28.822Z",
+                "enabled": true
+              },
+              "roller": {
+                "reply": "Ps4 Battle Beaver",
+                "updated_at": "2023-08-13T05:15:49.034Z",
+                "enabled": true
+              },
+              "sens": {
+                "reply": "4-3 Linear No Deadzone",
+                "updated_at": "2025-10-13T05:31:00.800Z",
+                "enabled": true
+              },
+              "settings": {
+                "reply": "https://www.twitch.tv/koyful/clip/ConcernedPunchySwallowFutureMan-vmU6aOPz3jkmFrqo",
+                "updated_at": "2025-10-13T07:20:05.674Z",
+                "enabled": true
+              }
+            }
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://b-gamers.net/apex-koyful/",
+          "type": "bestgamers",
+          "data": {
+            "page_date": "2026-12-23",
+            "text_sha256": "9262147a898a77ebeafafd808579bd595fba006ef9103f952915cd1040aea252",
+            "keyword_lines": []
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://prosettings.net/players/koyful/",
+          "type": "manual",
+          "status": "pending"
+        }
+      ],
+      "why": "rotation"
+    },
+    {
+      "index": 22,
+      "id": "panic",
+      "name": "Panic",
+      "sources": [
+        {
+          "url": "https://nightbot.tv/t/panicapex/commands",
+          "type": "nightbot",
+          "status": "failed",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://streamelements.com/panicapex/commands",
+          "type": "streamelements",
+          "data": {
+            "channel_id": "668cb844be506b8b7afca53c",
+            "display_name": "PanicApex",
+            "commands": {}
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://b-gamers.net/apex-panic/",
+          "type": "bestgamers",
+          "data": {
+            "page_date": "2027-01-02",
+            "text_sha256": "35336be938eb3d394fadfa8a7dd912f55fb465bc7e958131a1aeacfd9f5483e0",
+            "keyword_lines": []
+          },
+          "status": "ok"
+        },
+        {
+          "url": "https://github.com/ssy2020666/padbase/blob/main/reports/2026-12-31-settings.md",
+          "type": "manual",
+          "status": "pending"
+        },
+        {
+          "url": "https://apexlegends-leaksnews.com/y5p6t81/",
+          "type": "manual",
+          "status": "pending"
+        }
+      ],
+      "why": "watch"
+    },
+    {
+      "index": 53,
+      "id": "staynaughty",
+      "name": "StayNaughty",
+      "sources": [
+        {
+          "url": "https://b-gamers.net/apex-staynaughty/",
+          "type": "bestgamers",
+          "data": {
+            "page_date": "2026-10-29",
+            "text_sha256": "c8839167b2444759ea5e603f8884ddfde3101ec1ef4b9d8d7e047e5218011c9e",
+            "keyword_lines": []
+          },
+          "status": "ok"
+        }
+      ],
+      "why": "watch"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "date": "2027-01-02",
+  "baseline": "2027-01-01",
+  "changes": [
+    {
+      "player_id": "zaine",
+      "player": "Zaine",
+      "kind": "bestgamers-page",
+      "old_page_date": "2026-12-04",
+      "new_page_date": "2026-12-04",
+      "url": "https://b-gamers.net/apex-zaine/",
+      "baseline": "2027-01-01",
+      "note": "page text changed; date bump alone does not prove a settings change"
+    },
+    {
+      "player_id": "xynew",
+      "player": "Xynew",
+      "kind": "bestgamers-page",
+      "old_page_date": "2026-12-09",
+      "new_page_date": "2026-12-09",
+      "url": "https://b-gamers.net/apex-xynew/",
+      "baseline": "2027-01-01",
+      "note": "page text changed; date bump alone does not prove a settings change"
+    },
+    {
+      "player_id": "lotr31",
+      "player": "LOTR31",
+      "kind": "bestgamers-page",
+      "old_page_date": "2026-12-30",
+      "new_page_date": "2026-12-30",
+      "url": "https://b-gamers.net/apex-lotr31/",
+      "baseline": "2027-01-01",
+      "note": "page text changed; date bump alone does not prove a settings change"
+    },
+    {
+      "player_id": "kazakh",
+      "player": "kazakh",
+      "kind": "bestgamers-page",
+      "old_page_date": "2026-10-30",
+      "new_page_date": "2026-10-30",
+      "url": "https://b-gamers.net/apex-kazakh/",
+      "baseline": "2027-01-01",
+      "note": "page text changed; date bump alone does not prove a settings change"
+    },
+    {
+      "player_id": "panic",
+      "player": "Panic",
+      "kind": "bestgamers-page",
+      "old_page_date": "2026-12-17",
+      "new_page_date": "2027-01-02",
+      "url": "https://b-gamers.net/apex-panic/",
+      "baseline": "2027-01-01",
+      "note": "page text changed; date bump alone does not prove a settings change"
+    },
+    {
+      "player_id": "staynaughty",
+      "player": "StayNaughty",
+      "kind": "bestgamers-page",
+      "old_page_date": "2026-10-29",
+      "new_page_date": "2026-10-29",
+      "url": "https://b-gamers.net/apex-staynaughty/",
+      "baseline": "2027-01-01",
+      "note": "page text changed; date bump alone does not prove a settings change"
+    }
+  ]
+}
